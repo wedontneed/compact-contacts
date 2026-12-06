@@ -1,0 +1,99 @@
+1
+00:00:00,800 --> 00:00:02,983
+Şirketi hatırlıyorsunuz ama
+adı hatırlamıyor musunuz?
+
+2
+00:00:03,333 --> 00:00:04,804
+Kişilerinizde şirkete, şehre,
+
+3
+00:00:04,844 --> 00:00:07,721
+telefon numarasına ya da
+notlara göre aramayı gösterelim.
+
+4
+00:00:09,275 --> 00:00:12,006
+Mac'te arama alanına
+tıklayın ve yazmaya başlayın.
+
+5
+00:00:14,175 --> 00:00:16,513
+Yazdığınız her harfle liste daralır.
+
+6
+00:00:18,325 --> 00:00:21,299
+Bir şirket yazın, orada
+çalışan herkes görünür.
+
+7
+00:00:21,669 --> 00:00:23,368
+Şehir de aynı şekilde çalışır.
+
+8
+00:00:24,919 --> 00:00:27,140
+Telefon numarasını istediğiniz
+biçimde yazabilirsiniz.
+
+9
+00:00:29,169 --> 00:00:31,610
+Parantezler, tireler ve
+boşluklar fark etmez.
+
+10
+00:00:35,069 --> 00:00:37,073
+Notlar siz istemedikçe aranmaz.
+
+11
+00:00:40,069 --> 00:00:44,710
+Notlarda Ara'yı açın; Lisbon, notlarında
+bu kelime geçen iki kişiyi bulur.
+
+12
+00:00:45,230 --> 00:00:46,474
+Çok mu fazla sonuç var?
+
+13
+00:00:50,480 --> 00:00:53,282
+Kelimeyi tırnak içine alın,
+yalnızca tam eşleşmeler kalır.
+
+14
+00:00:58,130 --> 00:01:00,682
+Komut Paleti'ni açmak
+için Command K'ye basın.
+
+15
+00:01:03,230 --> 00:01:07,418
+Dışa Aktarma Merkezi gibi komutları bulur
+ve herhangi bir kişiye doğrudan gider.
+
+16
+00:01:16,130 --> 00:01:18,769
+iPhone'da Ara sekmesini açın ve yazın.
+
+17
+00:01:25,930 --> 00:01:29,695
+Alanın altındaki çipler aramayı
+Şehir gibi tek bir alana daraltır.
+
+18
+00:01:35,680 --> 00:01:38,268
+Telefon numaraları ve tırnaklar
+Mac'tekiyle aynı çalışır.
+
+19
+00:01:49,142 --> 00:01:52,546
+Arama cihazınızda çalışır,
+kişileriniz cihazdan hiç çıkmaz.
+
+20
+00:01:52,896 --> 00:01:56,097
+Compact Contacts; Mac,
+iPhone ve iPad için.
+
+21
+00:01:56,447 --> 00:01:59,836
+Adım adım rehberler
+compactcontacts.com adresinde.
+

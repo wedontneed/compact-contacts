@@ -1,0 +1,96 @@
+1
+00:00:00,800 --> 00:00:04,087
+¿Te llegó un archivo vCard de una
+feria o de un teléfono antiguo?
+
+2
+00:00:04,437 --> 00:00:07,442
+Así se importa con seguridad,
+con una vista previa primero.
+
+3
+00:00:10,275 --> 00:00:14,337
+En el Mac, elige Importar vCard... en
+el menú Archivo y selecciona el archivo.
+
+4
+00:00:14,707 --> 00:00:16,414
+Todavía no se importa nada.
+
+5
+00:00:19,057 --> 00:00:22,094
+Revisar la importación de vCard
+muestra cada tarjeta del archivo.
+
+6
+00:00:22,444 --> 00:00:25,038
+También eliges la cuenta
+a la que van las tarjetas.
+
+7
+00:00:25,558 --> 00:00:28,189
+Cada tarjeta aparece como
+Listo o recibe una advertencia.
+
+8
+00:00:29,208 --> 00:00:32,602
+Puede que Chloe Bennett ya esté en
+tus contactos, así que déjala fuera.
+
+9
+00:00:33,122 --> 00:00:35,162
+Desmarca cualquier otra
+tarjeta que no quieras.
+
+10
+00:00:36,322 --> 00:00:37,721
+Luego haz clic en Importar.
+
+11
+00:00:38,972 --> 00:00:41,958
+El resumen muestra qué se
+importó y qué se omitió.
+
+12
+00:00:47,672 --> 00:00:49,445
+Si aun así se cuela un duplicado,
+
+13
+00:00:49,485 --> 00:00:52,906
+nuestro vídeo sobre combinar
+duplicados muestra cómo arreglarlo.
+
+14
+00:00:55,716 --> 00:00:59,046
+En el iPhone, abre Limpieza
+y toca Importar vCard.
+
+15
+00:01:00,116 --> 00:01:03,162
+Elige la cuenta y luego
+el archivo en Archivos.
+
+16
+00:01:16,966 --> 00:01:19,916
+Requieren atención muestra solo
+las tarjetas con advertencia.
+
+17
+00:01:23,916 --> 00:01:26,476
+Deja fuera lo que no
+quieras e importa el resto.
+
+18
+00:01:37,616 --> 00:01:40,721
+El archivo se lee en tu
+dispositivo y no se sube nada.
+
+19
+00:01:41,071 --> 00:01:44,273
+Compact Contacts, para Mac, iPhone y iPad.
+
+20
+00:01:44,623 --> 00:01:48,012
+Las guías paso a paso están
+en compactcontacts.com.
+

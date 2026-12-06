@@ -1,0 +1,110 @@
+1
+00:00:00,800 --> 00:00:03,124
+Some lists should keep
+themselves up to date.
+
+2
+00:00:03,474 --> 00:00:05,808
+Here's how to build a
+Smart View that shows
+
+3
+00:00:05,848 --> 00:00:07,955
+only the contacts matching your rules.
+
+4
+00:00:08,515 --> 00:00:12,560
+On Mac, choose New Smart View from
+the Contact menu, and give it a name.
+
+5
+00:00:15,500 --> 00:00:17,913
+The columns you see now
+are saved with the view.
+
+6
+00:00:18,500 --> 00:00:21,064
+Add a condition: City, Equals, Berlin.
+
+7
+00:00:26,549 --> 00:00:29,591
+Then add Company, Exists,
+as a second condition.
+
+8
+00:00:31,823 --> 00:00:35,151
+With All conditions,
+a contact has to match every rule.
+
+9
+00:00:35,521 --> 00:00:39,500
+Save, and the view shows only the
+two Berlin contacts with a company.
+
+10
+00:00:42,270 --> 00:00:45,659
+To widen it, right-click the
+view and choose Edit Smart View.
+
+11
+00:00:46,787 --> 00:00:50,988
+Switch to Any condition, and a
+contact only needs to match one rule.
+
+12
+00:00:51,508 --> 00:00:54,961
+Now everyone in Berlin,
+and everyone with a company, shows up.
+
+13
+00:00:57,731 --> 00:00:59,483
+Smart Views are not tags.
+
+14
+00:00:59,833 --> 00:01:03,389
+A tag is saved on the contacts
+and syncs with your account,
+
+15
+00:01:03,429 --> 00:01:06,552
+while a Smart View stores
+only its rules and layout.
+
+16
+00:01:09,362 --> 00:01:13,603
+On iPhone, open Lists and tap the
+plus button next to Smart Views.
+
+17
+00:01:14,123 --> 00:01:16,857
+Name the view, then add
+the same two conditions.
+
+18
+00:01:25,024 --> 00:01:28,372
+All conditions is selected,
+so both rules have to match.
+
+19
+00:01:31,049 --> 00:01:33,256
+Save, and the new view appears in Lists.
+
+20
+00:01:36,591 --> 00:01:38,882
+Open it to see the same two contacts.
+
+21
+00:01:41,652 --> 00:01:44,891
+Smart Views run on your device,
+and nothing is uploaded.
+
+22
+00:01:45,241 --> 00:01:48,442
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+23
+00:01:48,792 --> 00:01:52,181
+The step-by-step guides
+are at compactcontacts.com.
+

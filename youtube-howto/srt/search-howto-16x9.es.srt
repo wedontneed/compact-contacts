@@ -1,0 +1,103 @@
+1
+00:00:00,800 --> 00:00:02,983
+¿Recuerdas la empresa, pero no el nombre?
+
+2
+00:00:03,333 --> 00:00:07,761
+Así se buscan contactos por empresa,
+ciudad, número de teléfono o notas.
+
+3
+00:00:09,275 --> 00:00:12,006
+En el Mac, haz clic en el campo
+de búsqueda y empieza a escribir.
+
+4
+00:00:14,175 --> 00:00:16,513
+La lista se acorta con
+cada letra que escribes.
+
+5
+00:00:18,325 --> 00:00:21,299
+Escribe una empresa y aparecen
+todos los que trabajan allí.
+
+6
+00:00:21,669 --> 00:00:23,368
+Una ciudad funciona igual.
+
+7
+00:00:24,919 --> 00:00:27,140
+Puedes escribir un número de
+teléfono en cualquier formato.
+
+8
+00:00:29,169 --> 00:00:31,610
+Los paréntesis, guiones
+y espacios no importan.
+
+9
+00:00:35,069 --> 00:00:37,073
+Las notas no se buscan hasta que lo pides.
+
+10
+00:00:40,069 --> 00:00:41,300
+Activa Buscar en notas,
+
+11
+00:00:41,340 --> 00:00:44,670
+y Lisbon encuentra los dos
+contactos cuyas notas lo mencionan.
+
+12
+00:00:45,230 --> 00:00:46,474
+¿Demasiados resultados?
+
+13
+00:00:50,480 --> 00:00:53,282
+Pon la palabra entre comillas y solo
+quedan las coincidencias exactas.
+
+14
+00:00:58,130 --> 00:01:00,682
+Pulsa Comando K para abrir
+la Paleta de comandos.
+
+15
+00:01:03,230 --> 00:01:05,333
+Encuentra comandos como
+Centro de exportación
+
+16
+00:01:05,373 --> 00:01:07,378
+y salta directamente a cualquier contacto.
+
+17
+00:01:16,130 --> 00:01:18,769
+En el iPhone, abre la
+pestaña Buscar y escribe.
+
+18
+00:01:25,930 --> 00:01:29,695
+Los chips bajo el campo limitan la
+búsqueda a un solo campo, como Ciudad.
+
+19
+00:01:35,680 --> 00:01:38,268
+Los números de teléfono y las comillas
+funcionan igual que en el Mac.
+
+20
+00:01:49,142 --> 00:01:52,546
+La búsqueda funciona en tu dispositivo
+y tus contactos nunca salen de él.
+
+21
+00:01:52,896 --> 00:01:56,097
+Compact Contacts, para Mac, iPhone y iPad.
+
+22
+00:01:56,447 --> 00:01:59,836
+Las guías paso a paso están
+en compactcontacts.com.
+

@@ -1,0 +1,121 @@
+1
+00:00:00,800 --> 00:00:02,615
+Prüfe vor einer Reise
+oder einer Kontaktaktion,
+
+2
+00:00:02,655 --> 00:00:03,986
+wen du überhaupt erreichen kannst.
+
+3
+00:00:04,296 --> 00:00:08,858
+So findest du Kontakte ohne Telefonnummer
+oder E-Mail – und füllst die Lücken.
+
+4
+00:00:10,500 --> 00:00:13,939
+Auf dem Mac suchen die intelligenten
+Ansichten in der Seitenleiste für dich.
+
+5
+00:00:14,900 --> 00:00:16,237
+Klicke auf „Ohne Telefonnummer“.
+
+6
+00:00:17,200 --> 00:00:19,266
+Vier Kontakte haben keine Telefonnummer.
+
+7
+00:00:20,600 --> 00:00:21,935
+Doppelklicke auf die leere Zelle,
+
+8
+00:00:21,975 --> 00:00:24,018
+tippe die Nummer ein und
+drücke den Zeilenschalter.
+
+9
+00:00:24,800 --> 00:00:26,726
+Die Karte verschwindet
+sofort aus der Liste.
+
+10
+00:00:27,100 --> 00:00:29,136
+Noch eine, und es sind
+nur noch zwei übrig.
+
+11
+00:00:33,111 --> 00:00:35,103
+„Fehlende E-Mail“ funktioniert genauso.
+
+12
+00:00:39,319 --> 00:00:41,831
+Trag die Adresse ein,
+und die Liste wird wieder kürzer.
+
+13
+00:00:43,819 --> 00:00:46,555
+„Ohne Unternehmen“ zeigt
+die Karten ohne Firma.
+
+14
+00:00:48,219 --> 00:00:51,714
+Für einen umfassenderen Blick öffne
+„Gesundheitscheck…“ im Menü „Kontakt“.
+
+15
+00:00:51,984 --> 00:00:54,745
+Er bewertet dein Adressbuch
+mit 0 bis 100 Punkten.
+
+16
+00:00:56,019 --> 00:00:59,413
+Außerdem listet er Karten ohne Name
+und Unternehmen sowie Telefonnummern,
+
+17
+00:00:59,453 --> 00:01:00,557
+die fehlerhaft aussehen.
+
+18
+00:01:07,333 --> 00:01:10,664
+Öffne auf dem iPhone den Tab „Listen“
+und tippe auf „Ohne Telefonnummer“.
+
+19
+00:01:13,219 --> 00:01:15,620
+Öffne eine Karte, tippe auf „Bearbeiten“
+und dann auf „Telefon hinzufügen“.
+
+20
+00:01:21,619 --> 00:01:23,807
+Speichern, und die Karte
+fällt aus der Liste.
+
+21
+00:01:26,026 --> 00:01:28,019
+„Fehlende E-Mail“ funktioniert genauso.
+
+22
+00:01:35,201 --> 00:01:37,913
+Mit jeder Karte, die du
+ergänzt, sinkt die Zahl.
+
+23
+00:01:38,619 --> 00:01:41,597
+Intelligente Ansichten und der
+Gesundheitscheck laufen auf deinem Gerät,
+
+24
+00:01:41,637 --> 00:01:42,617
+nichts wird hochgeladen.
+
+25
+00:01:42,927 --> 00:01:46,128
+Compact Contacts für Mac, iPhone und iPad.
+
+26
+00:01:46,398 --> 00:01:49,787
+Die Schritt-für-Schritt-Anleitungen
+findest du auf compactcontacts.com.
+

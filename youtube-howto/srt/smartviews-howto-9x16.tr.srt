@@ -1,0 +1,28 @@
+1
+00:00:01,030 --> 00:00:03,292
+Kendini güncel tutan bir
+liste mi istiyorsunuz?
+
+2
+00:00:03,812 --> 00:00:07,504
+Listeler'de Akıllı Görünümler'in yanındaki
+artıya dokunun ve görünüme ad verin.
+
+3
+00:00:09,142 --> 00:00:12,583
+Kuralları ekleyin: Şehir
+eşittir Berlin ve Şirket var.
+
+4
+00:00:22,797 --> 00:00:25,390
+Kaydedin; yalnızca uyan kişiler görünür.
+
+5
+00:00:29,287 --> 00:00:32,210
+Mac'te görünümü genişletmek
+için Herhangi bir koşul'a geçin.
+
+6
+00:00:33,475 --> 00:00:36,675
+Compact Contacts, compactcontacts.com'da.
+

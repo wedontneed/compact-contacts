@@ -1,0 +1,91 @@
+1
+00:00:00,800 --> 00:00:04,572
+Need your contacts in a spreadsheet,
+or as a file for another app?
+
+2
+00:00:04,922 --> 00:00:08,311
+Here's how to export exactly the
+contacts and fields you want.
+
+3
+00:00:11,600 --> 00:00:15,224
+On Mac, open a Smart View,
+or select the contacts you want.
+
+4
+00:00:15,640 --> 00:00:18,109
+Then choose Export Center
+from the File menu.
+
+5
+00:00:20,200 --> 00:00:25,209
+Pick the scope, here the Smart View,
+and the format: CSV, Excel, or vCard.
+
+6
+00:00:26,920 --> 00:00:29,679
+For a spreadsheet, choose
+which fields to include.
+
+7
+00:00:30,840 --> 00:00:34,666
+Separate Columns gives every phone
+number and email its own column.
+
+8
+00:00:35,036 --> 00:00:39,324
+Review shows the count and the privacy
+details before anything is written.
+
+9
+00:00:40,236 --> 00:00:42,100
+Choose a location, and save.
+
+10
+00:00:46,776 --> 00:00:50,861
+The file opens in Excel or Numbers,
+with one contact per row.
+
+11
+00:00:55,971 --> 00:00:58,226
+For a vCard, decide about notes.
+
+12
+00:00:58,611 --> 00:01:00,465
+Notes can hold private details,
+
+13
+00:01:00,505 --> 00:01:04,437
+so Include Contact Notes stays off
+unless you trust the recipient.
+
+14
+00:01:09,631 --> 00:01:13,570
+On iPhone, open the Smart View,
+then Export Center in Clean Up.
+
+15
+00:01:20,011 --> 00:01:22,954
+Choose the scope, CSV,
+and the Business fields.
+
+16
+00:01:28,971 --> 00:01:31,236
+Review, then save the file to Files.
+
+17
+00:01:38,191 --> 00:01:41,561
+The export is made on your device,
+and nothing is uploaded.
+
+18
+00:01:41,911 --> 00:01:45,112
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+19
+00:01:45,462 --> 00:01:48,851
+The step-by-step guides
+are at compactcontacts.com.
+

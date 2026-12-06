@@ -1,0 +1,26 @@
+1
+00:00:00,480 --> 00:00:02,336
+¿Tus contactos en una hoja de cálculo?
+
+2
+00:00:05,000 --> 00:00:08,372
+En Limpieza, abre Centro de exportación
+y elige la vista inteligente.
+
+3
+00:00:12,760 --> 00:00:15,044
+Elige CSV y luego los campos que quieras.
+
+4
+00:00:18,520 --> 00:00:20,737
+Revisa y guarda el archivo en Archivos.
+
+5
+00:00:26,692 --> 00:00:29,734
+En el Mac también puedes
+exportar a Excel y vCard.
+
+6
+00:00:31,532 --> 00:00:34,732
+Compact Contacts, en compactcontacts.com.
+

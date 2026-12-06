@@ -1,0 +1,32 @@
+1
+00:00:00,680 --> 00:00:02,863
+Şirketi hatırlıyorsunuz ama
+adı hatırlamıyor musunuz?
+
+2
+00:00:03,383 --> 00:00:06,422
+Ara’da şirketi yazın,
+orada çalışan herkes görünür.
+
+3
+00:00:09,315 --> 00:00:12,042
+Yalnızca bir alanda aramak için
+Şehir gibi bir çipe dokunun.
+
+4
+00:00:15,725 --> 00:00:17,708
+Telefon numaraları her biçimde çalışır.
+
+5
+00:00:22,125 --> 00:00:24,714
+Yalnızca tam eşleşmeler
+için adı tırnak içine alın.
+
+6
+00:00:27,803 --> 00:00:29,797
+Mac'te notlarda da arayabilirsiniz.
+
+7
+00:00:31,603 --> 00:00:34,802
+Compact Contacts, compactcontacts.com'da.
+

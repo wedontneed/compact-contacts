@@ -1,0 +1,32 @@
+1
+00:00:00,480 --> 00:00:02,336
+Ihre Kontakte in einer Tabelle?
+
+2
+00:00:05,000 --> 00:00:06,763
+Öffnen Sie unter „Aufräumen“
+die Exportzentrale
+
+3
+00:00:06,803 --> 00:00:08,332
+und wählen Sie die intelligente Ansicht.
+
+4
+00:00:12,760 --> 00:00:15,044
+Wählen Sie CSV und dann
+die gewünschten Felder.
+
+5
+00:00:18,520 --> 00:00:20,737
+Überprüfen und die Datei
+in der Dateien-App sichern.
+
+6
+00:00:26,692 --> 00:00:29,734
+Auf dem Mac können Sie auch nach
+Excel und vCard exportieren.
+
+7
+00:00:31,532 --> 00:00:34,732
+Compact Contacts, auf compactcontacts.com.
+

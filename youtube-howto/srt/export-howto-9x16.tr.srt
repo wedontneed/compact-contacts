@@ -1,0 +1,26 @@
+1
+00:00:00,480 --> 00:00:02,336
+Kişileriniz bir tabloda mı?
+
+2
+00:00:05,000 --> 00:00:08,372
+Temizlik'te Dışa Aktarma Merkezi'ni
+açın ve Akıllı Görünümü seçin.
+
+3
+00:00:12,760 --> 00:00:15,044
+CSV'yi, sonra istediğiniz alanları seçin.
+
+4
+00:00:18,520 --> 00:00:20,737
+İnceleyin ve dosyayı Dosyalar'a kaydedin.
+
+5
+00:00:26,692 --> 00:00:29,734
+Mac'te Excel ve vCard olarak
+da dışa aktarabilirsiniz.
+
+6
+00:00:31,532 --> 00:00:34,732
+Compact Contacts, compactcontacts.com'da.
+

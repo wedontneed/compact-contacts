@@ -1,0 +1,94 @@
+1
+00:00:00,800 --> 00:00:06,310
+Work contacts on Gmail, family on iCloud,
+and the company directory on Exchange?
+
+2
+00:00:06,660 --> 00:00:08,992
+Here's how to manage
+them all in one place.
+
+3
+00:00:09,512 --> 00:00:12,036
+On Mac, every account
+appears in the sidebar,
+
+4
+00:00:12,076 --> 00:00:14,193
+with its own color and contact count.
+
+5
+00:00:14,603 --> 00:00:16,776
+Click one to see only its contacts.
+
+6
+00:00:20,843 --> 00:00:23,231
+This Exchange directory is read-only.
+
+7
+00:00:25,003 --> 00:00:28,836
+Its cards say they can't be edited,
+and the Edit button is turned off.
+
+8
+00:00:31,203 --> 00:00:34,692
+Click All Contacts, and every
+account is back in one table.
+
+9
+00:00:35,062 --> 00:00:38,471
+Select a card, and its Accounts
+section shows where it lives.
+
+10
+00:00:41,241 --> 00:00:44,254
+When you add a contact,
+choose the account it's saved to.
+
+11
+00:00:49,242 --> 00:00:50,931
+Here, it goes to Gmail.
+
+12
+00:00:53,342 --> 00:00:55,845
+Save, and the app tells
+you where the card went.
+
+13
+00:01:05,012 --> 00:01:08,339
+On iPhone, your accounts are
+at the bottom of the Lists tab.
+
+14
+00:01:12,712 --> 00:01:16,545
+Cards from the read-only directory
+open without an Edit button.
+
+15
+00:01:22,812 --> 00:01:25,157
+Open Gmail and tap the plus button.
+
+16
+00:01:28,312 --> 00:01:31,810
+Pick the account first, so you
+always know where the new card goes.
+
+17
+00:01:46,950 --> 00:01:50,548
+Compact Contacts works with the
+accounts already on your device,
+
+18
+00:01:50,588 --> 00:01:51,934
+and nothing is uploaded.
+
+19
+00:01:52,324 --> 00:01:55,526
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+20
+00:01:55,876 --> 00:01:59,265
+The step-by-step guides
+are at compactcontacts.com.
+

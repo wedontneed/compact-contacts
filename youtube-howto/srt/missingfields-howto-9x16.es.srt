@@ -1,0 +1,32 @@
+1
+00:00:00,300 --> 00:00:02,482
+¿Quién de tus contactos no
+tiene número de teléfono?
+
+2
+00:00:03,696 --> 00:00:05,632
+Abre Listas y luego Sin teléfono.
+
+3
+00:00:06,670 --> 00:00:09,224
+Abre una tarjeta, toca
+Editar y añade el número.
+
+4
+00:00:14,500 --> 00:00:16,438
+Guarda, y la lista se acorta.
+
+5
+00:00:18,207 --> 00:00:20,199
+Correo electrónico
+faltante funciona igual.
+
+6
+00:00:22,400 --> 00:00:24,862
+En Mac, completas lo que falta
+directamente en la tabla.
+
+7
+00:00:30,817 --> 00:00:34,017
+Compact Contacts, en compactcontacts.com.
+

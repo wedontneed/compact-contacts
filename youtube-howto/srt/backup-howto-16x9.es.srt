@@ -1,0 +1,123 @@
+1
+00:00:00,800 --> 00:00:02,821
+Antes de una gran limpieza,
+haz una copia de seguridad.
+
+2
+00:00:03,091 --> 00:00:05,062
+Así puedes hacer una
+copia de tus contactos,
+
+3
+00:00:05,102 --> 00:00:06,606
+ver qué ha cambiado y deshacerlo.
+
+4
+00:00:08,200 --> 00:00:10,639
+En Mac, abre Copia de seguridad
+desde el menú Archivo.
+
+5
+00:00:12,455 --> 00:00:16,641
+Hacer copia de todos los contactos guarda
+cada tarjeta en un solo archivo vCard,
+
+6
+00:00:16,681 --> 00:00:17,925
+donde quieras guardarlo.
+
+7
+00:00:19,255 --> 00:00:21,280
+Luego activa Guardar un historial diario.
+
+8
+00:00:21,550 --> 00:00:25,940
+Cada día en que algo cambia,
+se guarda una copia cifrada en este Mac.
+
+9
+00:00:26,755 --> 00:00:27,904
+Ahora, la limpieza.
+
+10
+00:00:31,250 --> 00:00:35,796
+Aquí se borra un cargo y se
+elimina un contacto por error.
+
+11
+00:00:39,945 --> 00:00:42,608
+Vuelve a abrir la ventana Copia de
+seguridad y luego Qué ha cambiado.
+
+12
+00:00:42,878 --> 00:00:46,161
+Compara tus contactos con
+la copia, campo por campo.
+
+13
+00:00:49,790 --> 00:00:52,827
+Cada campo muestra lo que tenía
+antes y lo que tiene ahora.
+
+14
+00:00:53,090 --> 00:00:55,061
+Revertir vuelve a poner el valor anterior.
+
+15
+00:00:55,690 --> 00:00:58,760
+La tarjeta eliminada aparece
+en Contactos eliminados.
+
+16
+00:00:59,190 --> 00:01:01,268
+Un clic en Restaurar,
+y vuelve a estar ahí.
+
+17
+00:01:06,982 --> 00:01:10,075
+Restaurar una copia solo
+añade las tarjetas que faltan.
+
+18
+00:01:10,345 --> 00:01:13,702
+Aquí ya está todo de vuelta,
+así que nada se añade dos veces.
+
+19
+00:01:18,182 --> 00:01:20,837
+En iPhone, Copia de seguridad
+está en la pestaña Limpieza.
+
+20
+00:01:23,829 --> 00:01:27,470
+Un toque en Hacer copia de todos los
+contactos guarda el archivo en Archivos.
+
+21
+00:01:30,107 --> 00:01:33,359
+Activa Guardar un historial diario
+y luego limpia como siempre.
+
+22
+00:01:42,472 --> 00:01:45,903
+Qué ha cambiado muestra la tarjeta
+eliminada y el campo modificado.
+
+23
+00:01:49,437 --> 00:01:51,545
+Restaura la tarjeta y revierte el campo.
+
+24
+00:01:59,982 --> 00:02:03,553
+El historial diario está cifrado
+y se queda en tu dispositivo.
+
+25
+00:02:03,823 --> 00:02:07,024
+Compact Contacts, para Mac, iPhone y iPad.
+
+26
+00:02:07,294 --> 00:02:10,683
+Las guías paso a paso están
+en compactcontacts.com.
+

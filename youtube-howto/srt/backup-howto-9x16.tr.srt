@@ -1,0 +1,40 @@
+1
+00:00:00,300 --> 00:00:02,040
+Yanlış kişiyi mi sildiniz?
+
+2
+00:00:02,350 --> 00:00:03,458
+Geri getirin.
+
+3
+00:00:07,993 --> 00:00:10,607
+Temizlik'i, sonra Yedekleme'yi,
+sonra Neler Değişti'yi açın.
+
+4
+00:00:14,515 --> 00:00:16,488
+Silinen kart orada listelenir.
+
+5
+00:00:17,148 --> 00:00:18,883
+Geri Yükle'ye dokunun, kart geri gelir.
+
+6
+00:00:20,906 --> 00:00:23,464
+Değişen bir alan da aynı
+şekilde geri alınabilir.
+
+7
+00:00:27,500 --> 00:00:29,926
+Bu, Günlük geçmiş tut açıkken çalışır.
+
+8
+00:00:32,250 --> 00:00:36,388
+Temizlikten önce açın ve tek
+dokunuşla tüm kişileri yedekleyin.
+
+9
+00:00:37,600 --> 00:00:40,800
+Compact Contacts,
+compactcontacts.com adresinde.
+

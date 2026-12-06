@@ -1,0 +1,37 @@
+1
+00:00:01,030 --> 00:00:03,292
+Eine Liste, die sich selbst aktuell hält?
+
+2
+00:00:03,812 --> 00:00:05,507
+Tippen Sie in „Listen“
+auf das Pluszeichen neben
+
+3
+00:00:05,547 --> 00:00:07,464
+„Intelligente Ansichten“ und
+benennen Sie die Ansicht.
+
+4
+00:00:09,142 --> 00:00:12,583
+Fügen Sie die Regeln hinzu: Stadt ist
+gleich Berlin, und Unternehmen vorhanden.
+
+5
+00:00:22,797 --> 00:00:25,390
+Sichern – und nur die
+passenden Kontakte erscheinen.
+
+6
+00:00:29,287 --> 00:00:31,184
+Auf dem Mac wechseln Sie zu
+„Mindestens eine Bedingung“,
+
+7
+00:00:31,224 --> 00:00:32,170
+um die Ansicht zu erweitern.
+
+8
+00:00:33,475 --> 00:00:36,675
+Compact Contacts, auf compactcontacts.com.
+

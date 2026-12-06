@@ -1,0 +1,34 @@
+1
+00:00:00,680 --> 00:00:02,863
+Vous vous souvenez de la
+société, mais pas du nom ?
+
+2
+00:00:03,383 --> 00:00:06,422
+Dans Rechercher, tapez la société :
+tous ceux qui y travaillent apparaissent.
+
+3
+00:00:09,315 --> 00:00:12,042
+Touchez une pastille, comme Ville,
+pour chercher dans un seul champ.
+
+4
+00:00:15,725 --> 00:00:17,708
+Les numéros de téléphone
+fonctionnent dans tous les formats.
+
+5
+00:00:22,125 --> 00:00:24,714
+Mettez un nom entre guillemets pour
+n’avoir que les correspondances exactes.
+
+6
+00:00:27,803 --> 00:00:29,797
+Sur Mac, vous pouvez aussi
+chercher dans les notes.
+
+7
+00:00:31,603 --> 00:00:34,802
+Compact Contacts, sur compactcontacts.com.
+

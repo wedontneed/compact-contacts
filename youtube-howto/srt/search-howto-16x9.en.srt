@@ -1,0 +1,94 @@
+1
+00:00:00,800 --> 00:00:02,983
+You remember the company,
+but not the name?
+
+2
+00:00:03,333 --> 00:00:07,761
+Here's how to search your contacts by
+company, city, phone number, or notes.
+
+3
+00:00:09,275 --> 00:00:12,006
+On Mac, click the search
+field and start typing.
+
+4
+00:00:14,175 --> 00:00:16,513
+The list narrows with
+every letter you type.
+
+5
+00:00:18,325 --> 00:00:21,299
+Type a company, and everyone
+who works there shows up.
+
+6
+00:00:21,669 --> 00:00:23,368
+A city works the same way.
+
+7
+00:00:24,919 --> 00:00:27,140
+You can type a phone number in any format.
+
+8
+00:00:29,169 --> 00:00:31,610
+Brackets, dashes, and spaces don't matter.
+
+9
+00:00:35,069 --> 00:00:37,073
+Notes aren't searched until you ask.
+
+10
+00:00:40,069 --> 00:00:44,710
+Turn on Search Notes, and Lisbon finds
+the two contacts whose notes mention it.
+
+11
+00:00:45,230 --> 00:00:46,474
+Too many results?
+
+12
+00:00:50,480 --> 00:00:53,282
+Put the word in quotes,
+and only exact matches stay.
+
+13
+00:00:58,130 --> 00:01:00,682
+Press Command K to open
+the Command Palette.
+
+14
+00:01:03,230 --> 00:01:07,418
+It finds commands like Export Center,
+and jumps straight to any contact.
+
+15
+00:01:16,130 --> 00:01:18,769
+On iPhone, open the Search tab and type.
+
+16
+00:01:25,930 --> 00:01:29,695
+The chips under the field narrow
+the search to one field, like City.
+
+17
+00:01:35,680 --> 00:01:38,268
+Phone numbers and quotes
+work just like on Mac.
+
+18
+00:01:49,142 --> 00:01:52,546
+Search runs on your device,
+and your contacts never leave it.
+
+19
+00:01:52,896 --> 00:01:56,097
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+20
+00:01:56,447 --> 00:01:59,836
+The step-by-step guides
+are at compactcontacts.com.
+

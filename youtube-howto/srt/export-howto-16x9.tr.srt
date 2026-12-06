@@ -1,0 +1,91 @@
+1
+00:00:00,800 --> 00:00:04,572
+Kişileriniz bir tabloda ya da başka bir
+uygulama için dosya olarak mı lazım?
+
+2
+00:00:04,922 --> 00:00:08,311
+Tam istediğiniz kişileri ve
+alanları dışa aktarmayı gösterelim.
+
+3
+00:00:11,600 --> 00:00:15,224
+Mac'te bir Akıllı Görünüm açın
+ya da istediğiniz kişileri seçin.
+
+4
+00:00:15,640 --> 00:00:18,109
+Sonra Dosya menüsünden Dışa
+Aktarma Merkezi…'ni seçin.
+
+5
+00:00:20,200 --> 00:00:25,209
+Kapsamı, burada Akıllı Görünümü,
+ve biçimi seçin: CSV, Excel ya da vCard.
+
+6
+00:00:26,920 --> 00:00:29,679
+Tablo için hangi alanların
+dahil edileceğini seçin.
+
+7
+00:00:30,840 --> 00:00:34,666
+Ayrı Sütunlar her telefon numarasına
+ve e-postaya kendi sütununu verir.
+
+8
+00:00:35,036 --> 00:00:39,324
+İncele, hiçbir şey yazılmadan önce sayıyı
+ve gizlilik ayrıntılarını gösterir.
+
+9
+00:00:40,236 --> 00:00:42,100
+Bir konum seçin ve kaydedin.
+
+10
+00:00:46,776 --> 00:00:50,861
+Dosya Excel'de ya da Numbers'ta, her
+satırda bir kişi olacak şekilde açılır.
+
+11
+00:00:55,971 --> 00:00:58,226
+vCard için notlar hakkında karar verin.
+
+12
+00:00:58,611 --> 00:01:00,411
+Notlar özel bilgiler içerebilir;
+
+13
+00:01:00,451 --> 00:01:04,437
+bu yüzden alıcıya güvenmiyorsanız
+Kişi Notlarını Dâhil Et kapalı kalır.
+
+14
+00:01:09,631 --> 00:01:13,570
+iPhone'da Akıllı Görünümü açın, sonra
+Temizlik'te Dışa Aktarma Merkezi'ne gidin.
+
+15
+00:01:20,011 --> 00:01:22,954
+Kapsamı, CSV’yi ve İş alanlarını seçin.
+
+16
+00:01:28,971 --> 00:01:31,236
+İnceleyin, sonra dosyayı
+Dosyalar'a kaydedin.
+
+17
+00:01:38,191 --> 00:01:41,561
+Dışa aktarma cihazınızda yapılır,
+hiçbir şey yüklenmez.
+
+18
+00:01:41,911 --> 00:01:45,112
+Compact Contacts; Mac,
+iPhone ve iPad için.
+
+19
+00:01:45,462 --> 00:01:48,851
+Adım adım rehberler
+compactcontacts.com adresinde.
+

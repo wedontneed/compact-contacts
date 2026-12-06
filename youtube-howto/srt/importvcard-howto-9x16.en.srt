@@ -1,0 +1,28 @@
+1
+00:00:00,830 --> 00:00:02,530
+Importing a vCard file?
+
+2
+00:00:03,050 --> 00:00:06,186
+In Clean Up, tap Import vCard,
+and choose the file.
+
+3
+00:00:12,783 --> 00:00:15,437
+Every card is checked
+before anything is saved.
+
+4
+00:00:18,563 --> 00:00:21,518
+Leave out possible duplicates,
+and import the rest.
+
+5
+00:00:28,573 --> 00:00:31,512
+On Mac, the same review
+opens from the File menu.
+
+6
+00:00:32,723 --> 00:00:35,923
+Compact Contacts, at compactcontacts.com.
+

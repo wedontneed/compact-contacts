@@ -1,0 +1,102 @@
+1
+00:00:00,800 --> 00:00:02,597
+¿Contactos de trabajo en Gmail,
+
+2
+00:00:02,637 --> 00:00:06,270
+la familia en iCloud y el directorio
+de la empresa en Exchange?
+
+3
+00:00:06,660 --> 00:00:08,992
+Así se gestionan todos en un solo lugar.
+
+4
+00:00:09,512 --> 00:00:11,832
+En el Mac, cada cuenta aparece en la barra
+
+5
+00:00:11,872 --> 00:00:14,193
+lateral con su propio color y un recuento.
+
+6
+00:00:14,603 --> 00:00:16,776
+Haz clic en una para
+ver solo sus contactos.
+
+7
+00:00:20,843 --> 00:00:23,231
+Este directorio de Exchange
+es de solo lectura.
+
+8
+00:00:25,003 --> 00:00:27,271
+Sus fichas indican
+«Este contacto no se puede editar.»
+
+9
+00:00:27,311 --> 00:00:28,796
+y el botón Editar está desactivado.
+
+10
+00:00:31,203 --> 00:00:34,692
+Haz clic en Todos los contactos y todas
+las cuentas vuelven a estar en una tabla.
+
+11
+00:00:35,062 --> 00:00:38,471
+Selecciona una ficha y la sección
+Cuentas muestra dónde está.
+
+12
+00:00:41,241 --> 00:00:44,254
+Al añadir un contacto, elige
+la cuenta en la que se guarda.
+
+13
+00:00:49,242 --> 00:00:50,931
+Aquí se guarda en Gmail.
+
+14
+00:00:53,342 --> 00:00:55,845
+Guarda, y la app te dice
+adónde fue la ficha.
+
+15
+00:01:05,012 --> 00:01:08,339
+En el iPhone, tus cuentas están
+al final de la pestaña Listas.
+
+16
+00:01:12,712 --> 00:01:16,545
+Las fichas del directorio de solo
+lectura se abren sin botón Editar.
+
+17
+00:01:22,812 --> 00:01:25,157
+Abre Gmail y toca el botón más.
+
+18
+00:01:28,312 --> 00:01:31,810
+Elige primero la cuenta, así siempre
+sabes adónde va la nueva ficha.
+
+19
+00:01:46,950 --> 00:01:49,365
+Compact Contacts trabaja
+con las cuentas que
+
+20
+00:01:49,405 --> 00:01:51,934
+ya tienes en tu dispositivo
+y no se sube nada.
+
+21
+00:01:52,324 --> 00:01:55,526
+Compact Contacts, para Mac, iPhone y iPad.
+
+22
+00:01:55,876 --> 00:01:59,265
+Las guías paso a paso están
+en compactcontacts.com.
+

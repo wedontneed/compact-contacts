@@ -1,0 +1,28 @@
+1
+00:00:01,030 --> 00:00:03,292
+Want a list that keeps itself up to date?
+
+2
+00:00:03,812 --> 00:00:07,504
+In Lists, tap the plus button next
+to Smart Views, and name the view.
+
+3
+00:00:09,142 --> 00:00:12,583
+Add the rules: City equals
+Berlin, and Company exists.
+
+4
+00:00:22,797 --> 00:00:25,390
+Save, and only the
+matching contacts show up.
+
+5
+00:00:29,287 --> 00:00:32,210
+On Mac, switch to Any
+condition to widen the view.
+
+6
+00:00:33,475 --> 00:00:36,675
+Compact Contacts, at compactcontacts.com.
+

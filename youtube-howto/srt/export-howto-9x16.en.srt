@@ -1,0 +1,26 @@
+1
+00:00:00,480 --> 00:00:02,336
+Your contacts, in a spreadsheet?
+
+2
+00:00:05,000 --> 00:00:08,372
+In Clean Up, open Export Center,
+and pick the Smart View.
+
+3
+00:00:12,760 --> 00:00:15,044
+Choose CSV, then the fields you want.
+
+4
+00:00:18,520 --> 00:00:20,737
+Review, and save the file to Files.
+
+5
+00:00:26,692 --> 00:00:29,734
+On Mac, you can export
+to Excel and vCard too.
+
+6
+00:00:31,532 --> 00:00:34,732
+Compact Contacts, at compactcontacts.com.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,830 --> 00:00:02,530
+Sie importieren eine vCard-Datei?
+
+2
+00:00:03,050 --> 00:00:06,186
+Tippen Sie unter „Aufräumen“ auf „vCard
+importieren“ und wählen Sie die Datei.
+
+3
+00:00:12,783 --> 00:00:15,437
+Jede Karte wird geprüft,
+bevor etwas gesichert wird.
+
+4
+00:00:18,563 --> 00:00:21,518
+Lassen Sie mögliche Duplikate
+weg und importieren Sie den Rest.
+
+5
+00:00:28,573 --> 00:00:31,512
+Auf dem Mac öffnet sich dieselbe
+Prüfung über das Menü „Ablage“.
+
+6
+00:00:32,723 --> 00:00:35,923
+Compact Contacts, auf compactcontacts.com.
+

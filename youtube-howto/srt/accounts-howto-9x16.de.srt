@@ -1,0 +1,32 @@
+1
+00:00:01,170 --> 00:00:04,042
+Gmail, iCloud und Exchange in einer App?
+
+2
+00:00:04,562 --> 00:00:07,045
+Unter „Listen“ hat jedes
+Konto seine eigene Liste.
+
+3
+00:00:10,232 --> 00:00:11,260
+Karten aus schreibgeschützten
+
+4
+00:00:11,300 --> 00:00:12,843
+Verzeichnissen lassen
+sich nicht bearbeiten.
+
+5
+00:00:20,853 --> 00:00:23,798
+Wählen Sie beim Hinzufügen das Konto,
+in dem der Kontakt gesichert wird.
+
+6
+00:00:28,863 --> 00:00:31,244
+Auf dem Mac teilen sich
+alle Konten eine Tabelle.
+
+7
+00:00:33,823 --> 00:00:37,023
+Compact Contacts, auf compactcontacts.com.
+

@@ -1,0 +1,110 @@
+1
+00:00:00,800 --> 00:00:02,983
+Vous vous souvenez de la
+société, mais pas du nom ?
+
+2
+00:00:03,333 --> 00:00:05,846
+Voici comment rechercher
+vos contacts par société,
+
+3
+00:00:05,886 --> 00:00:07,721
+ville, numéro de téléphone ou notes.
+
+4
+00:00:09,275 --> 00:00:12,006
+Sur Mac, cliquez dans le champ de
+recherche et commencez à taper.
+
+5
+00:00:14,175 --> 00:00:16,513
+La liste se réduit à chaque lettre saisie.
+
+6
+00:00:18,325 --> 00:00:21,299
+Tapez une société, et tous ceux
+qui y travaillent apparaissent.
+
+7
+00:00:21,669 --> 00:00:23,368
+Une ville fonctionne de la même façon.
+
+8
+00:00:24,919 --> 00:00:27,140
+Vous pouvez taper un numéro de
+téléphone dans n’importe quel format.
+
+9
+00:00:29,169 --> 00:00:31,610
+Parenthèses, tirets et espaces
+n’ont aucune importance.
+
+10
+00:00:35,069 --> 00:00:37,073
+Les notes ne sont pas recherchées
+tant que vous ne le demandez pas.
+
+11
+00:00:40,069 --> 00:00:41,635
+Activez la recherche dans les notes,
+
+12
+00:00:41,675 --> 00:00:44,670
+et « Lisbon » trouve les deux contacts
+dont les notes le mentionnent.
+
+13
+00:00:45,230 --> 00:00:46,474
+Trop de résultats ?
+
+14
+00:00:50,480 --> 00:00:53,282
+Mettez le mot entre guillemets, et seules
+les correspondances exactes restent.
+
+15
+00:00:58,130 --> 00:01:00,682
+Appuyez sur Commande K pour
+ouvrir la palette de commandes.
+
+16
+00:01:03,230 --> 00:01:05,487
+Elle trouve des commandes
+comme Centre d’exportation
+
+17
+00:01:05,527 --> 00:01:07,378
+et va directement à
+n’importe quel contact.
+
+18
+00:01:16,130 --> 00:01:18,769
+Sur iPhone, ouvrez l’onglet
+Rechercher et tapez.
+
+19
+00:01:25,930 --> 00:01:29,695
+Les pastilles sous le champ limitent la
+recherche à un seul champ, comme Ville.
+
+20
+00:01:35,680 --> 00:01:38,268
+Les numéros de téléphone et les
+guillemets fonctionnent comme sur Mac.
+
+21
+00:01:49,142 --> 00:01:52,546
+La recherche s’exécute sur votre appareil,
+et vos contacts ne le quittent jamais.
+
+22
+00:01:52,896 --> 00:01:56,097
+Compact Contacts,
+pour Mac, iPhone et iPad.
+
+23
+00:01:56,447 --> 00:01:59,836
+Les guides pas à pas sont
+sur compactcontacts.com.
+

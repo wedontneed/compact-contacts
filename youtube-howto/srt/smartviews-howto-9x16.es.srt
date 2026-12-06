@@ -1,0 +1,33 @@
+1
+00:00:01,030 --> 00:00:03,292
+¿Quieres una lista que
+se mantenga al día sola?
+
+2
+00:00:03,812 --> 00:00:05,686
+En Listas, toca el
+botón más junto a Vistas
+
+3
+00:00:05,726 --> 00:00:07,464
+inteligentes y ponle nombre a la vista.
+
+4
+00:00:09,142 --> 00:00:12,583
+Añade las reglas: Ciudad es
+igual a Berlín, y Empresa existe.
+
+5
+00:00:22,797 --> 00:00:25,390
+Guarda, y solo aparecen
+los contactos que cumplen.
+
+6
+00:00:29,287 --> 00:00:32,210
+En el Mac, cambia a Cualquier
+condición para ampliar la vista.
+
+7
+00:00:33,475 --> 00:00:36,675
+Compact Contacts, en compactcontacts.com.
+

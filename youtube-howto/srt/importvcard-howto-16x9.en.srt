@@ -1,0 +1,96 @@
+1
+00:00:00,800 --> 00:00:04,087
+Got a vCard file from a trade
+fair, or from an old phone?
+
+2
+00:00:04,437 --> 00:00:07,442
+Here's how to import it safely,
+with a preview first.
+
+3
+00:00:10,275 --> 00:00:14,337
+On Mac, choose Import vCard from
+the File menu, and pick the file.
+
+4
+00:00:14,707 --> 00:00:16,414
+Nothing is imported yet.
+
+5
+00:00:19,057 --> 00:00:22,094
+Review vCard Import shows
+every card in the file.
+
+6
+00:00:22,444 --> 00:00:25,038
+You also choose the
+account the cards go into.
+
+7
+00:00:25,558 --> 00:00:28,189
+Each card is marked Ready,
+or gets a warning.
+
+8
+00:00:29,208 --> 00:00:32,602
+Chloe Bennett may already be in
+your contacts, so leave her out.
+
+9
+00:00:33,122 --> 00:00:35,162
+Untick any other card you don't want.
+
+10
+00:00:36,322 --> 00:00:37,721
+Then click Import.
+
+11
+00:00:38,972 --> 00:00:41,958
+The summary shows what was
+imported, and what was skipped.
+
+12
+00:00:47,672 --> 00:00:49,626
+If a duplicate slips in anyway,
+
+13
+00:00:49,666 --> 00:00:52,906
+our video on merging
+duplicates shows how to fix it.
+
+14
+00:00:55,716 --> 00:00:59,046
+On iPhone, open Clean
+Up and tap Import vCard.
+
+15
+00:01:00,116 --> 00:01:03,162
+Choose the account, then pick
+the file from the Files app.
+
+16
+00:01:16,966 --> 00:01:19,916
+Needs Attention shows only
+the cards with a warning.
+
+17
+00:01:23,916 --> 00:01:26,476
+Leave out what you don't
+want, and import the rest.
+
+18
+00:01:37,616 --> 00:01:40,721
+The file is read on your device,
+and nothing is uploaded.
+
+19
+00:01:41,071 --> 00:01:44,273
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+20
+00:01:44,623 --> 00:01:48,012
+The step-by-step guides
+are at compactcontacts.com.
+

@@ -1,0 +1,126 @@
+1
+00:00:00,800 --> 00:00:02,821
+Mach vor einem großen
+Aufräumen ein Backup.
+
+2
+00:00:03,091 --> 00:00:06,646
+So sicherst du deine Kontakte, siehst
+jede Änderung und machst sie rückgängig.
+
+3
+00:00:08,200 --> 00:00:10,639
+Öffne auf dem Mac
+„Backup…“ im Menü „Ablage“.
+
+4
+00:00:12,455 --> 00:00:15,980
+„Alle Kontakte sichern…“ speichert
+jede Karte in einer vCard-Datei,
+
+5
+00:00:16,020 --> 00:00:17,925
+die du ablegen kannst, wo du willst.
+
+6
+00:00:19,255 --> 00:00:21,280
+Schalte dann
+„Täglichen Verlauf führen“ ein.
+
+7
+00:00:21,550 --> 00:00:23,275
+An jedem Tag, an dem sich etwas ändert,
+
+8
+00:00:23,315 --> 00:00:25,900
+wird ein verschlüsseltes Backup
+auf diesem Mac gespeichert.
+
+9
+00:00:26,755 --> 00:00:27,904
+Jetzt wird aufgeräumt.
+
+10
+00:00:31,250 --> 00:00:35,796
+Hier wird eine Berufsbezeichnung gelöscht
+und versehentlich ein Kontakt entfernt.
+
+11
+00:00:39,945 --> 00:00:42,608
+Öffne wieder das Backup-Fenster
+und dann „Was sich geändert hat“.
+
+12
+00:00:42,878 --> 00:00:46,161
+Es vergleicht deine Kontakte
+Feld für Feld mit dem Backup.
+
+13
+00:00:49,790 --> 00:00:52,827
+Jedes Feld zeigt, was vorher
+drinstand und was jetzt drinsteht.
+
+14
+00:00:53,090 --> 00:00:55,061
+„Zurücksetzen“ stellt den
+alten Wert wieder her.
+
+15
+00:00:55,690 --> 00:00:58,760
+Die gelöschte Karte steht
+unter „Entfernte Kontakte“.
+
+16
+00:00:59,190 --> 00:01:01,268
+Ein Klick auf „Wiederherstellen“,
+und sie ist wieder da.
+
+17
+00:01:06,982 --> 00:01:10,075
+Eine Wiederherstellung fügt nur
+die Karten hinzu, die fehlen.
+
+18
+00:01:10,345 --> 00:01:13,702
+Hier ist schon alles zurück,
+also wird nichts doppelt angelegt.
+
+19
+00:01:18,182 --> 00:01:20,837
+Auf dem iPhone findest du
+„Backup“ im Tab „Aufräumen“.
+
+20
+00:01:23,829 --> 00:01:27,470
+Ein Tipp auf „Alle Kontakte sichern…“
+speichert die Datei in der Dateien-App.
+
+21
+00:01:30,107 --> 00:01:33,359
+Schalte „Täglichen Verlauf führen“
+ein und räume wie gewohnt auf.
+
+22
+00:01:42,472 --> 00:01:45,903
+„Was sich geändert hat“ zeigt die
+entfernte Karte und das geänderte Feld.
+
+23
+00:01:49,437 --> 00:01:51,545
+Stell die Karte wieder her
+und setze das Feld zurück.
+
+24
+00:01:59,982 --> 00:02:03,553
+Der tägliche Verlauf ist verschlüsselt
+und bleibt auf deinem Gerät.
+
+25
+00:02:03,823 --> 00:02:07,024
+Compact Contacts für Mac, iPhone und iPad.
+
+26
+00:02:07,294 --> 00:02:10,683
+Die Schritt-für-Schritt-Anleitungen
+findest du auf compactcontacts.com.
+

@@ -1,0 +1,31 @@
+1
+00:00:00,300 --> 00:00:02,115
+Same number, three formats?
+
+2
+00:00:03,517 --> 00:00:06,132
+Select the contacts, then tap Bulk Edit.
+
+3
+00:00:08,935 --> 00:00:13,263
+Pick Phone Numbers, then Find and replace,
+and enter the pattern from the guide.
+
+4
+00:00:19,725 --> 00:00:22,431
+The preview shows every
+change before you apply it.
+
+5
+00:00:26,862 --> 00:00:29,388
+Now every US number reads the same way.
+
+6
+00:00:31,700 --> 00:00:35,176
+On Mac, you can also relabel
+cell and iPhone as mobile.
+
+7
+00:00:37,400 --> 00:00:40,600
+Compact Contacts, at compactcontacts.com.
+

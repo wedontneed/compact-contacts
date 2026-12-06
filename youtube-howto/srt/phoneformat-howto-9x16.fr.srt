@@ -1,0 +1,37 @@
+1
+00:00:00,300 --> 00:00:02,115
+Même numéro, trois formats ?
+
+2
+00:00:03,517 --> 00:00:06,132
+Sélectionnez les contacts,
+puis touchez Modification groupée.
+
+3
+00:00:08,935 --> 00:00:10,401
+Choisissez Numéros de téléphone,
+
+4
+00:00:10,441 --> 00:00:13,223
+puis Rechercher et remplacer,
+et saisissez le motif du guide.
+
+5
+00:00:19,725 --> 00:00:22,431
+L’aperçu montre chaque
+modification avant de l’appliquer.
+
+6
+00:00:26,862 --> 00:00:29,388
+Tous les numéros américains
+ont maintenant le même format.
+
+7
+00:00:31,700 --> 00:00:35,176
+Sur Mac, vous pouvez aussi
+renommer cell et iPhone en mobile.
+
+8
+00:00:37,400 --> 00:00:40,600
+Compact Contacts, sur compactcontacts.com.
+

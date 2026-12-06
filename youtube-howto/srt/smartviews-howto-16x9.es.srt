@@ -1,0 +1,111 @@
+1
+00:00:00,800 --> 00:00:03,124
+Algunas listas deberían
+mantenerse al día solas.
+
+2
+00:00:03,474 --> 00:00:05,747
+Así se crea una vista
+inteligente que muestra
+
+3
+00:00:05,787 --> 00:00:07,955
+solo los contactos que cumplen tus reglas.
+
+4
+00:00:08,515 --> 00:00:12,560
+En el Mac, elige Nueva vista inteligente…
+en el menú Contacto y ponle un nombre.
+
+5
+00:00:15,500 --> 00:00:17,913
+Las columnas que ves ahora
+se guardan con la vista.
+
+6
+00:00:18,500 --> 00:00:21,064
+Añade una condición:
+Ciudad, Es igual a, Berlín.
+
+7
+00:00:26,549 --> 00:00:29,591
+Luego añade Empresa, Existe,
+como segunda condición.
+
+8
+00:00:31,823 --> 00:00:35,151
+Con Todas las condiciones,
+un contacto debe cumplir todas las reglas.
+
+9
+00:00:35,521 --> 00:00:39,500
+Guarda, y la vista muestra solo los dos
+contactos de Berlín que tienen empresa.
+
+10
+00:00:42,270 --> 00:00:45,659
+Para ampliarla, haz clic derecho en la
+vista y elige Editar vista inteligente…
+
+11
+00:00:46,787 --> 00:00:50,988
+Cambia a Cualquier condición, y basta
+con que un contacto cumpla una regla.
+
+12
+00:00:51,508 --> 00:00:54,961
+Ahora aparecen todos los de Berlín
+y todos los que tienen empresa.
+
+13
+00:00:57,731 --> 00:00:59,483
+Las vistas inteligentes no son etiquetas.
+
+14
+00:00:59,833 --> 00:01:03,172
+Una etiqueta se guarda en los contactos
+y se sincroniza con tu cuenta,
+
+15
+00:01:03,212 --> 00:01:06,552
+mientras que una vista inteligente
+solo guarda sus reglas y su diseño.
+
+16
+00:01:09,362 --> 00:01:13,603
+En el iPhone, abre Listas y toca el
+botón más junto a Vistas inteligentes.
+
+17
+00:01:14,123 --> 00:01:16,857
+Ponle nombre a la vista y añade
+las mismas dos condiciones.
+
+18
+00:01:25,024 --> 00:01:28,372
+Todas las condiciones está seleccionado,
+así que deben cumplirse ambas reglas.
+
+19
+00:01:31,049 --> 00:01:33,256
+Guarda, y la nueva
+vista aparece en Listas.
+
+20
+00:01:36,591 --> 00:01:38,882
+Ábrela para ver los mismos dos contactos.
+
+21
+00:01:41,652 --> 00:01:44,891
+Las vistas inteligentes funcionan
+en tu dispositivo y no se sube nada.
+
+22
+00:01:45,241 --> 00:01:48,442
+Compact Contacts, para Mac, iPhone y iPad.
+
+23
+00:01:48,792 --> 00:01:52,181
+Las guías paso a paso están
+en compactcontacts.com.
+

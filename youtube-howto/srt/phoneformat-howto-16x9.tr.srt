@@ -1,0 +1,137 @@
+1
+00:00:00,800 --> 00:00:02,665
+Aynı numara, üç farklı biçim.
+
+2
+00:00:02,935 --> 00:00:05,306
+Kişilerinizdeki tüm
+telefon numaralarını tek
+
+3
+00:00:05,346 --> 00:00:07,605
+seferde aynı biçime getirmeyi gösterelim.
+
+4
+00:00:10,300 --> 00:00:12,638
+Mac'te temizlemek istediğiniz grubu açın.
+
+5
+00:00:13,820 --> 00:00:17,637
+Bu fuar bağlantılarının numaraları
+farklı biçimlerde yazılmış.
+
+6
+00:00:18,500 --> 00:00:22,079
+Hepsini seçin ve Kişi menüsünden
+Toplu Düzenle…'yi seçin.
+
+7
+00:00:25,700 --> 00:00:28,241
+Telefon Numaraları’nı,
+sonra Bul ve değiştir’i seçin.
+
+8
+00:00:31,000 --> 00:00:35,677
+Rehberdeki deseni yapıştırın ve gruplar
+arasında noktalarla yeni biçimi yazın.
+
+9
+00:00:38,000 --> 00:00:40,498
+Düzenli ifade ve Tüm
+değer seçeneklerini açın.
+
+10
+00:00:44,400 --> 00:00:47,495
+Değişiklikleri İncele, her numaranın
+önceki ve sonraki hâlini gösterir.
+
+11
+00:00:47,765 --> 00:00:49,794
+Uygulayana kadar hiçbir şey kaydedilmez.
+
+12
+00:00:50,700 --> 00:00:53,923
+Uygulayın; artık tüm ABD
+numaraları aynı biçimde.
+
+13
+00:00:54,400 --> 00:00:57,069
+Bu desen yalnızca ABD ve
+Kanada numaralarını kapsar,
+
+14
+00:00:57,109 --> 00:01:00,098
+bu yüzden Birleşik Krallık
+numarası kendi biçiminde kalır.
+
+15
+00:01:02,800 --> 00:01:04,485
+Etiketler de karışık olabilir.
+
+16
+00:01:04,755 --> 00:01:07,548
+cell, iPhone ve cep aynı anlama gelir.
+
+17
+00:01:08,200 --> 00:01:11,698
+Toplu Düzenle’yi yeniden açın ve Eşleşen
+girişleri yeniden etiketle’yi seçin.
+
+18
+00:01:14,156 --> 00:01:18,144
+Etikete göre eşleştirin, üç adı
+yazın ve yeni etiketi cep yapın.
+
+19
+00:01:26,512 --> 00:01:27,849
+İnceleyin, sonra uygulayın.
+
+20
+00:01:30,912 --> 00:01:33,747
+Artık her numaranın tek bir
+biçimi ve tek bir etiketi var.
+
+21
+00:01:37,122 --> 00:01:39,722
+iPhone'da Listeler'de grubu açın, Seç'e,
+
+22
+00:01:39,762 --> 00:01:43,287
+sonra Tümünü Seç'e dokunun
+ve Toplu Düzenleme'yi seçin.
+
+23
+00:01:46,792 --> 00:01:49,193
+Telefon Numaraları ve
+Bul ve değiştir’i seçin.
+
+24
+00:01:49,463 --> 00:01:53,483
+Aynı iki anahtarı açın, sonra
+yeni biçimi ve deseni girin.
+
+25
+00:01:58,039 --> 00:02:02,277
+Önizleme, değişecek beş numarayı ve
+olduğu gibi kalacak ikisini gösterir.
+
+26
+00:02:04,012 --> 00:02:07,478
+Değişiklikleri uygulayın;
+kartlar Mac'inizdekilerle aynı olur.
+
+27
+00:02:10,512 --> 00:02:13,795
+Toplu Düzenleme cihazınızda
+çalışır, hiçbir şey yüklenmez.
+
+28
+00:02:14,065 --> 00:02:17,266
+Compact Contacts; Mac,
+iPhone ve iPad için.
+
+29
+00:02:17,536 --> 00:02:20,925
+Adım adım rehberler
+compactcontacts.com adresinde.
+

@@ -1,0 +1,107 @@
+1
+00:00:00,800 --> 00:00:02,353
+Contacts pro dans Gmail,
+
+2
+00:00:02,393 --> 00:00:06,270
+famille dans iCloud et annuaire
+d’entreprise dans Exchange ?
+
+3
+00:00:06,660 --> 00:00:08,992
+Voici comment tout gérer au même endroit.
+
+4
+00:00:09,512 --> 00:00:12,543
+Sur Mac, chaque compte apparaît
+dans la barre latérale,
+
+5
+00:00:12,583 --> 00:00:14,193
+avec sa couleur et un nombre.
+
+6
+00:00:14,603 --> 00:00:16,776
+Cliquez sur un compte pour
+ne voir que ses contacts.
+
+7
+00:00:20,843 --> 00:00:23,231
+Cet annuaire Exchange
+est en lecture seule.
+
+8
+00:00:25,003 --> 00:00:27,359
+Ses fiches indiquent
+« Ce contact ne peut pas être modifié. »
+
+9
+00:00:27,399 --> 00:00:28,796
+et le bouton Modifier est désactivé.
+
+10
+00:00:31,203 --> 00:00:32,450
+Cliquez sur Tous les contacts :
+
+11
+00:00:32,490 --> 00:00:34,652
+tous les comptes sont de
+nouveau dans un seul tableau.
+
+12
+00:00:35,062 --> 00:00:38,471
+Sélectionnez une fiche : la section
+Comptes indique où elle se trouve.
+
+13
+00:00:41,241 --> 00:00:44,254
+Quand vous ajoutez un contact,
+choisissez le compte où il est enregistré.
+
+14
+00:00:49,242 --> 00:00:50,931
+Ici, elle va dans Gmail.
+
+15
+00:00:53,342 --> 00:00:55,845
+Enregistrez : l’app vous
+indique où la fiche est allée.
+
+16
+00:01:05,012 --> 00:01:08,339
+Sur iPhone, vos comptes sont
+en bas de l’onglet Listes.
+
+17
+00:01:12,712 --> 00:01:16,545
+Les fiches de l’annuaire en lecture
+seule s’ouvrent sans bouton Modifier.
+
+18
+00:01:22,812 --> 00:01:25,157
+Ouvrez Gmail et touchez le bouton plus.
+
+19
+00:01:28,312 --> 00:01:31,810
+Choisissez d’abord le compte : vous
+savez toujours où va la nouvelle fiche.
+
+20
+00:01:46,950 --> 00:01:50,412
+Compact Contacts utilise les comptes
+déjà présents sur votre appareil,
+
+21
+00:01:50,452 --> 00:01:51,934
+et rien n’est envoyé en ligne.
+
+22
+00:01:52,324 --> 00:01:55,526
+Compact Contacts,
+pour Mac, iPhone et iPad.
+
+23
+00:01:55,876 --> 00:01:59,265
+Les guides pas à pas sont
+sur compactcontacts.com.
+

@@ -1,0 +1,29 @@
+1
+00:00:00,300 --> 00:00:02,482
+Who in your contacts has no phone number?
+
+2
+00:00:03,696 --> 00:00:05,632
+Open Lists, then Missing Phone.
+
+3
+00:00:06,670 --> 00:00:09,224
+Open a card, tap Edit, and add the number.
+
+4
+00:00:14,500 --> 00:00:16,438
+Save, and the list gets shorter.
+
+5
+00:00:18,207 --> 00:00:20,199
+Missing Email works the same way.
+
+6
+00:00:22,400 --> 00:00:24,862
+On Mac, you fill the
+gaps right in the table.
+
+7
+00:00:30,817 --> 00:00:34,017
+Compact Contacts, at compactcontacts.com.
+
