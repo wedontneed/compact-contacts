@@ -1,0 +1,107 @@
+1
+00:00:00,800 --> 00:00:02,482
+Arbeitskontakte in Gmail,
+
+2
+00:00:02,522 --> 00:00:06,270
+Familie in iCloud und das
+Firmenverzeichnis in Exchange?
+
+3
+00:00:06,660 --> 00:00:08,992
+So verwalten Sie alles an einem Ort.
+
+4
+00:00:09,512 --> 00:00:12,523
+Auf dem Mac erscheint jedes
+Konto in der Seitenleiste,
+
+5
+00:00:12,563 --> 00:00:14,193
+mit eigener Farbe und Anzahl.
+
+6
+00:00:14,603 --> 00:00:16,776
+Klicken Sie auf eines,
+um nur seine Kontakte zu sehen.
+
+7
+00:00:20,843 --> 00:00:23,231
+Dieses Exchange-Verzeichnis
+ist schreibgeschützt.
+
+8
+00:00:25,003 --> 00:00:27,518
+Seine Karten melden „Dieser Kontakt
+kann nicht bearbeitet werden.“,
+
+9
+00:00:27,558 --> 00:00:28,796
+und „Bearbeiten“ ist deaktiviert.
+
+10
+00:00:31,203 --> 00:00:34,692
+Klicken Sie auf „Alle Kontakte“, und
+alle Konten sind wieder in einer Tabelle.
+
+11
+00:00:35,062 --> 00:00:38,471
+Wählen Sie eine Karte aus, und der
+Bereich „Konten“ zeigt, wo sie liegt.
+
+12
+00:00:41,241 --> 00:00:42,481
+Wenn Sie einen Kontakt hinzufügen,
+
+13
+00:00:42,521 --> 00:00:44,214
+wählen Sie das Konto,
+in dem er gesichert wird.
+
+14
+00:00:49,242 --> 00:00:50,931
+Hier landet sie in Gmail.
+
+15
+00:00:53,342 --> 00:00:55,845
+Sichern – und die App sagt
+Ihnen, wohin die Karte ging.
+
+16
+00:01:05,012 --> 00:01:08,339
+Auf dem iPhone finden Sie Ihre
+Konten unten im Tab „Listen“.
+
+17
+00:01:12,712 --> 00:01:16,545
+Karten aus dem schreibgeschützten
+Verzeichnis öffnen sich ohne „Bearbeiten“.
+
+18
+00:01:22,812 --> 00:01:25,157
+Öffnen Sie Gmail und tippen
+Sie auf das Pluszeichen.
+
+19
+00:01:28,312 --> 00:01:31,810
+Wählen Sie zuerst das Konto, damit Sie
+immer wissen, wohin die neue Karte geht.
+
+20
+00:01:46,950 --> 00:01:50,427
+Compact Contacts arbeitet mit
+den Konten auf Ihrem Gerät,
+
+21
+00:01:50,467 --> 00:01:51,934
+nichts wird hochgeladen.
+
+22
+00:01:52,324 --> 00:01:55,526
+Compact Contacts für Mac, iPhone und iPad.
+
+23
+00:01:55,876 --> 00:01:59,265
+Die Schritt-für-Schritt-Anleitungen
+finden Sie auf compactcontacts.com.
+

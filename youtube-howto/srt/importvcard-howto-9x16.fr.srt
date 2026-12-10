@@ -1,0 +1,28 @@
+1
+00:00:00,830 --> 00:00:02,530
+Vous importez un fichier vCard ?
+
+2
+00:00:03,050 --> 00:00:06,186
+Dans Nettoyage, touchez Importer
+une vCard et choisissez le fichier.
+
+3
+00:00:12,783 --> 00:00:15,437
+Chaque fiche est vérifiée
+avant tout enregistrement.
+
+4
+00:00:18,563 --> 00:00:21,518
+Laissez de côté les doublons
+possibles et importez le reste.
+
+5
+00:00:28,573 --> 00:00:31,512
+Sur Mac, la même vérification
+s’ouvre depuis le menu Fichier.
+
+6
+00:00:32,723 --> 00:00:35,923
+Compact Contacts, sur compactcontacts.com.
+

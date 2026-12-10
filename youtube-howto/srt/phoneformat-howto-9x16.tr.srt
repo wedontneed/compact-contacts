@@ -1,0 +1,36 @@
+1
+00:00:00,300 --> 00:00:02,115
+Aynı numara, üç farklı biçim mi?
+
+2
+00:00:03,517 --> 00:00:06,132
+Kişileri seçin, sonra
+Toplu Düzenleme'ye dokunun.
+
+3
+00:00:08,935 --> 00:00:10,116
+Telefon Numaraları’nı,
+
+4
+00:00:10,156 --> 00:00:13,223
+sonra Bul ve değiştir’i seçin
+ve rehberdeki deseni girin.
+
+5
+00:00:19,725 --> 00:00:22,431
+Önizleme, uygulamadan önce
+her değişikliği gösterir.
+
+6
+00:00:26,862 --> 00:00:29,388
+Artık tüm ABD numaraları aynı biçimde.
+
+7
+00:00:31,700 --> 00:00:35,176
+Mac'te cell ve iPhone etiketlerini
+de cep olarak değiştirebilirsiniz.
+
+8
+00:00:37,400 --> 00:00:40,600
+Compact Contacts, compactcontacts.com'da.
+

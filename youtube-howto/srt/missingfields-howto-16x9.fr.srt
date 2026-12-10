@@ -1,0 +1,119 @@
+1
+00:00:00,800 --> 00:00:04,026
+Avant un voyage ou une prospection,
+vérifiez qui vous pouvez vraiment joindre.
+
+2
+00:00:04,296 --> 00:00:07,737
+Voici comment trouver les contacts sans
+numéro de téléphone ou sans e-mail,
+
+3
+00:00:07,777 --> 00:00:08,818
+et combler les manques.
+
+4
+00:00:10,500 --> 00:00:13,939
+Sur Mac, les Vues intelligentes de la
+barre latérale cherchent pour vous.
+
+5
+00:00:14,900 --> 00:00:16,237
+Cliquez sur Sans téléphone.
+
+6
+00:00:17,200 --> 00:00:19,266
+Quatre contacts n’ont pas
+de numéro de téléphone.
+
+7
+00:00:20,600 --> 00:00:24,058
+Double-cliquez sur la cellule vide,
+tapez le numéro et appuyez sur Retour.
+
+8
+00:00:24,800 --> 00:00:26,726
+La fiche quitte aussitôt la liste.
+
+9
+00:00:27,100 --> 00:00:29,136
+Encore une, et il n’en reste que deux.
+
+10
+00:00:33,111 --> 00:00:35,103
+Courriel manquant
+fonctionne de la même façon.
+
+11
+00:00:39,319 --> 00:00:41,831
+Ajoutez l’adresse, et la
+liste raccourcit encore.
+
+12
+00:00:43,819 --> 00:00:46,555
+Sans entreprise affiche
+les fiches sans entreprise.
+
+13
+00:00:48,219 --> 00:00:51,714
+Pour une vérification plus large, ouvrez
+Bilan de santé depuis le menu Contact.
+
+14
+00:00:51,984 --> 00:00:54,745
+Il note votre carnet
+d’adresses de 0 à 100.
+
+15
+00:00:56,019 --> 00:00:58,199
+Il liste aussi les fiches
+sans nom ni entreprise,
+
+16
+00:00:58,239 --> 00:01:00,557
+et les numéros de téléphone
+qui semblent incorrects.
+
+17
+00:01:07,333 --> 00:01:10,664
+Sur iPhone, ouvrez l’onglet
+Listes et touchez Sans téléphone.
+
+18
+00:01:13,219 --> 00:01:15,620
+Ouvrez une fiche, touchez Modifier,
+puis Ajouter un téléphone.
+
+19
+00:01:21,619 --> 00:01:23,807
+Enregistrez, et la fiche quitte la liste.
+
+20
+00:01:26,026 --> 00:01:28,019
+Courriel manquant
+fonctionne de la même façon.
+
+21
+00:01:35,201 --> 00:01:37,913
+À chaque fiche complétée,
+le nombre baisse.
+
+22
+00:01:38,619 --> 00:01:41,734
+Les Vues intelligentes et le Bilan de
+santé fonctionnent sur votre appareil,
+
+23
+00:01:41,774 --> 00:01:42,617
+et rien n’est envoyé.
+
+24
+00:01:42,927 --> 00:01:46,128
+Compact Contacts,
+pour Mac, iPhone et iPad.
+
+25
+00:01:46,398 --> 00:01:49,787
+Les guides pas à pas sont
+sur compactcontacts.com.
+

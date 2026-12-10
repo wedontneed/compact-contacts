@@ -1,0 +1,32 @@
+1
+00:00:00,680 --> 00:00:02,863
+You remember the company,
+but not the name?
+
+2
+00:00:03,383 --> 00:00:06,422
+In Search, type the company,
+and everyone there shows up.
+
+3
+00:00:09,315 --> 00:00:12,042
+Tap a chip, like City,
+to search just one field.
+
+4
+00:00:15,725 --> 00:00:17,708
+Phone numbers work in any format.
+
+5
+00:00:22,125 --> 00:00:24,714
+Put a name in quotes
+for exact matches only.
+
+6
+00:00:27,803 --> 00:00:29,797
+On Mac, you can search notes too.
+
+7
+00:00:31,603 --> 00:00:34,802
+Compact Contacts, at compactcontacts.com.
+

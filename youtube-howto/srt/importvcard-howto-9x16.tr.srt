@@ -1,0 +1,28 @@
+1
+00:00:00,830 --> 00:00:02,530
+vCard dosyası mı içe aktarıyorsunuz?
+
+2
+00:00:03,050 --> 00:00:06,186
+Temizlik'te vCard İçe Aktar'a
+dokunun ve dosyayı seçin.
+
+3
+00:00:12,783 --> 00:00:15,437
+Hiçbir şey kaydedilmeden
+önce her kart kontrol edilir.
+
+4
+00:00:18,563 --> 00:00:21,518
+Olası yinelenenleri dışarıda
+bırakın, gerisini içe aktarın.
+
+5
+00:00:28,573 --> 00:00:31,512
+Mac'te aynı inceleme
+Dosya menüsünden açılır.
+
+6
+00:00:32,723 --> 00:00:35,923
+Compact Contacts, compactcontacts.com'da.
+

@@ -1,0 +1,114 @@
+1
+00:00:00,800 --> 00:00:03,124
+Bazı listeler kendini güncel tutmalı.
+
+2
+00:00:03,474 --> 00:00:05,747
+Yalnızca kurallarınıza
+uyan kişileri gösteren
+
+3
+00:00:05,787 --> 00:00:07,955
+bir Akıllı Görünüm oluşturmayı gösterelim.
+
+4
+00:00:08,515 --> 00:00:12,560
+Mac'te Kişi menüsünden Yeni Akıllı
+Görünüm…'ü seçin ve bir ad verin.
+
+5
+00:00:15,500 --> 00:00:17,913
+Şu an gördüğünüz sütunlar
+görünümle birlikte kaydedilir.
+
+6
+00:00:18,500 --> 00:00:21,064
+Bir koşul ekleyin: Şehir, Eşittir, Berlin.
+
+7
+00:00:26,549 --> 00:00:29,591
+Sonra ikinci koşul olarak
+Şirket, Var ekleyin.
+
+8
+00:00:31,823 --> 00:00:35,151
+Tüm koşullar seçiliyken bir
+kişi her kurala uymalıdır.
+
+9
+00:00:35,521 --> 00:00:39,500
+Kaydedin; görünüm yalnızca şirketi
+olan iki Berlin kişisini gösterir.
+
+10
+00:00:42,270 --> 00:00:45,659
+Genişletmek için görünüme sağ tıklayıp
+Akıllı Görünümü Düzenle…'yi seçin.
+
+11
+00:00:46,787 --> 00:00:50,988
+Herhangi bir koşul'a geçin;
+kişinin tek bir kurala uyması yeter.
+
+12
+00:00:51,508 --> 00:00:54,961
+Artık Berlin'deki herkes ve
+şirketi olan herkes görünür.
+
+13
+00:00:57,731 --> 00:00:59,483
+Akıllı Görünümler etiket değildir.
+
+14
+00:00:59,833 --> 00:01:03,230
+Etiket kişilerin üzerine kaydedilir
+ve hesabınızla eşitlenir;
+
+15
+00:01:03,270 --> 00:01:06,552
+Akıllı Görünüm ise yalnızca
+kurallarını ve düzenini saklar.
+
+16
+00:01:09,362 --> 00:01:11,154
+iPhone'da Listeler'i açın ve Akıllı
+
+17
+00:01:11,194 --> 00:01:13,563
+Görünümler'in yanındaki
+artı düğmesine dokunun.
+
+18
+00:01:14,123 --> 00:01:16,857
+Görünüme ad verin, sonra
+aynı iki koşulu ekleyin.
+
+19
+00:01:25,024 --> 00:01:28,372
+Tüm koşullar seçili, yani iki
+kurala da uyulması gerekir.
+
+20
+00:01:31,049 --> 00:01:33,256
+Kaydedin; yeni görünüm
+Listeler'de görünür.
+
+21
+00:01:36,591 --> 00:01:38,882
+Açın, aynı iki kişiyi görün.
+
+22
+00:01:41,652 --> 00:01:44,891
+Akıllı Görünümler cihazınızda
+çalışır, hiçbir şey yüklenmez.
+
+23
+00:01:45,241 --> 00:01:48,442
+Compact Contacts; Mac,
+iPhone ve iPad için.
+
+24
+00:01:48,792 --> 00:01:52,181
+Adım adım rehberler
+compactcontacts.com adresinde.
+

@@ -1,0 +1,44 @@
+1
+00:00:00,300 --> 00:00:02,040
+Vous avez supprimé le mauvais contact ?
+
+2
+00:00:02,350 --> 00:00:03,458
+Récupérez-le.
+
+3
+00:00:07,993 --> 00:00:10,607
+Ouvrez Nettoyage, puis Sauvegarde,
+puis Ce qui a changé.
+
+4
+00:00:14,515 --> 00:00:16,488
+La fiche supprimée y figure.
+
+5
+00:00:17,148 --> 00:00:18,883
+Touchez Restaurer, et elle est de retour.
+
+6
+00:00:20,906 --> 00:00:23,464
+Un champ modifié se
+rétablit de la même façon.
+
+7
+00:00:27,500 --> 00:00:29,926
+Cela fonctionne quand Conserver un
+historique quotidien est activé.
+
+8
+00:00:32,250 --> 00:00:33,762
+Activez-le avant un nettoyage,
+
+9
+00:00:33,802 --> 00:00:36,348
+et sauvegardez tous vos
+contacts d’un seul toucher.
+
+10
+00:00:37,600 --> 00:00:40,800
+Compact Contacts, sur compactcontacts.com.
+

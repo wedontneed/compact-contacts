@@ -1,0 +1,97 @@
+1
+00:00:00,800 --> 00:00:04,087
+Un fichier vCard venu d’un
+salon ou d’un ancien téléphone ?
+
+2
+00:00:04,437 --> 00:00:07,442
+Voici comment l’importer en toute
+sécurité, avec un aperçu d’abord.
+
+3
+00:00:10,275 --> 00:00:14,337
+Sur Mac, choisissez Importer une vCard…
+dans le menu Fichier, puis le fichier.
+
+4
+00:00:14,707 --> 00:00:16,414
+Rien n’est encore importé.
+
+5
+00:00:19,057 --> 00:00:22,094
+Vérifier l’importation vCard
+montre chaque fiche du fichier.
+
+6
+00:00:22,444 --> 00:00:25,038
+Vous choisissez aussi le
+compte qui recevra les fiches.
+
+7
+00:00:25,558 --> 00:00:28,189
+Chaque fiche est marquée Prêt
+ou reçoit un avertissement.
+
+8
+00:00:29,208 --> 00:00:32,602
+Chloe Bennett est peut-être déjà dans
+vos contacts : laissez-la de côté.
+
+9
+00:00:33,122 --> 00:00:35,162
+Décochez toute autre fiche
+dont vous ne voulez pas.
+
+10
+00:00:36,322 --> 00:00:37,721
+Puis cliquez sur Importer.
+
+11
+00:00:38,972 --> 00:00:41,958
+Le résumé montre ce qui a été
+importé et ce qui a été ignoré.
+
+12
+00:00:47,672 --> 00:00:49,335
+Si un doublon passe quand même,
+
+13
+00:00:49,375 --> 00:00:52,906
+notre vidéo sur la fusion des
+doublons montre comment le corriger.
+
+14
+00:00:55,716 --> 00:00:59,046
+Sur iPhone, ouvrez Nettoyage
+et touchez Importer une vCard.
+
+15
+00:01:00,116 --> 00:01:03,162
+Choisissez le compte,
+puis le fichier dans Fichiers.
+
+16
+00:01:16,966 --> 00:01:19,916
+À vérifier n’affiche que les
+fiches avec un avertissement.
+
+17
+00:01:23,916 --> 00:01:26,476
+Laissez de côté ce que vous ne
+voulez pas et importez le reste.
+
+18
+00:01:37,616 --> 00:01:40,721
+Le fichier est lu sur votre appareil,
+et rien n’est envoyé en ligne.
+
+19
+00:01:41,071 --> 00:01:44,273
+Compact Contacts,
+pour Mac, iPhone et iPad.
+
+20
+00:01:44,623 --> 00:01:48,012
+Les guides pas à pas sont
+sur compactcontacts.com.
+

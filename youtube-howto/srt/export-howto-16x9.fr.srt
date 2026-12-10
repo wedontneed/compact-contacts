@@ -1,0 +1,102 @@
+1
+00:00:00,800 --> 00:00:04,572
+Besoin de vos contacts dans un tableur,
+ou dans un fichier pour une autre app ?
+
+2
+00:00:04,922 --> 00:00:08,311
+Voici comment exporter exactement
+les contacts et les champs voulus.
+
+3
+00:00:11,600 --> 00:00:15,224
+Sur Mac, ouvrez une vue intelligente
+ou sélectionnez les contacts voulus.
+
+4
+00:00:15,640 --> 00:00:18,109
+Puis choisissez Centre
+d’exportation… dans le menu Fichier.
+
+5
+00:00:20,200 --> 00:00:23,057
+Choisissez le périmètre,
+ici la vue intelligente,
+
+6
+00:00:23,097 --> 00:00:25,169
+et le format : CSV, Excel ou vCard.
+
+7
+00:00:26,920 --> 00:00:29,679
+Pour un tableur, choisissez
+les champs à inclure.
+
+8
+00:00:30,840 --> 00:00:34,666
+Colonnes séparées donne à chaque numéro
+et chaque e-mail sa propre colonne.
+
+9
+00:00:35,036 --> 00:00:39,324
+Vérifier montre le nombre et les détails
+de confidentialité avant toute écriture.
+
+10
+00:00:40,236 --> 00:00:42,100
+Choisissez un emplacement et enregistrez.
+
+11
+00:00:46,776 --> 00:00:50,861
+Le fichier s’ouvre dans Excel ou
+Numbers, avec un contact par ligne.
+
+12
+00:00:55,971 --> 00:00:58,226
+Pour une vCard, décidez pour les notes.
+
+13
+00:00:58,611 --> 00:01:00,734
+Les notes peuvent contenir
+des informations privées :
+
+14
+00:01:00,774 --> 00:01:02,565
+Inclure les notes du
+contact reste désactivé,
+
+15
+00:01:02,605 --> 00:01:04,437
+sauf si vous faites
+confiance au destinataire.
+
+16
+00:01:09,631 --> 00:01:13,570
+Sur iPhone, ouvrez la vue intelligente,
+puis Centre d’exportation dans Nettoyage.
+
+17
+00:01:20,011 --> 00:01:22,954
+Choisissez le périmètre,
+CSV et les champs Professionnel.
+
+18
+00:01:28,971 --> 00:01:31,236
+Vérifiez, puis enregistrez
+le fichier dans Fichiers.
+
+19
+00:01:38,191 --> 00:01:41,561
+L’export est créé sur votre appareil,
+et rien n’est envoyé en ligne.
+
+20
+00:01:41,911 --> 00:01:45,112
+Compact Contacts,
+pour Mac, iPhone et iPad.
+
+21
+00:01:45,462 --> 00:01:48,851
+Les guides pas à pas sont
+sur compactcontacts.com.
+

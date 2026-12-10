@@ -1,0 +1,32 @@
+1
+00:00:00,300 --> 00:00:02,482
+Wer in deinen Kontakten
+hat keine Telefonnummer?
+
+2
+00:00:03,696 --> 00:00:05,632
+Öffne „Listen“ und dann
+„Ohne Telefonnummer“.
+
+3
+00:00:06,670 --> 00:00:09,224
+Öffne eine Karte, tippe auf
+„Bearbeiten“ und füge die Nummer hinzu.
+
+4
+00:00:14,500 --> 00:00:16,438
+Speichern, und die Liste wird kürzer.
+
+5
+00:00:18,207 --> 00:00:20,199
+„Fehlende E-Mail“ funktioniert genauso.
+
+6
+00:00:22,400 --> 00:00:24,862
+Auf dem Mac füllst du die
+Lücken direkt in der Tabelle.
+
+7
+00:00:30,817 --> 00:00:34,017
+Compact Contacts, auf compactcontacts.com.
+

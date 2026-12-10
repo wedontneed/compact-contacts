@@ -1,0 +1,32 @@
+1
+00:00:00,300 --> 00:00:02,482
+Kişilerinizden hangisinin
+telefon numarası yok?
+
+2
+00:00:03,696 --> 00:00:05,632
+Listeler'i, sonra Telefonu Eksik'i açın.
+
+3
+00:00:06,670 --> 00:00:09,224
+Bir kartı açın, Düzenle'ye
+dokunun ve numarayı ekleyin.
+
+4
+00:00:14,500 --> 00:00:16,438
+Kaydedin, liste kısalır.
+
+5
+00:00:18,207 --> 00:00:20,199
+E-postası Eksik de aynı şekilde çalışır.
+
+6
+00:00:22,400 --> 00:00:24,862
+Mac'te boşlukları doğrudan
+tabloda doldurursunuz.
+
+7
+00:00:30,817 --> 00:00:34,017
+Compact Contacts,
+compactcontacts.com adresinde.
+

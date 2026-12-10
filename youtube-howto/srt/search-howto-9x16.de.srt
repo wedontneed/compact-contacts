@@ -1,0 +1,34 @@
+1
+00:00:00,680 --> 00:00:02,863
+Sie kennen das Unternehmen,
+aber nicht den Namen?
+
+2
+00:00:03,383 --> 00:00:06,422
+Geben Sie unter „Suchen“ das Unternehmen
+ein, und alle dort erscheinen.
+
+3
+00:00:09,315 --> 00:00:12,042
+Tippen Sie auf einen Chip wie „Ort“,
+um nur ein Feld zu durchsuchen.
+
+4
+00:00:15,725 --> 00:00:17,708
+Telefonnummern funktionieren
+in jedem Format.
+
+5
+00:00:22,125 --> 00:00:24,714
+Setzen Sie einen Namen in
+Anführungszeichen für exakte Treffer.
+
+6
+00:00:27,803 --> 00:00:29,797
+Auf dem Mac können Sie
+auch Notizen durchsuchen.
+
+7
+00:00:31,603 --> 00:00:34,802
+Compact Contacts, auf compactcontacts.com.
+

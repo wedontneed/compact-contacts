@@ -1,0 +1,37 @@
+1
+00:00:00,300 --> 00:00:02,115
+¿El mismo número en tres formatos?
+
+2
+00:00:03,517 --> 00:00:06,132
+Selecciona los contactos
+y toca Edición en lote.
+
+3
+00:00:08,935 --> 00:00:11,607
+Elige Números de teléfono,
+luego Buscar y reemplazar,
+
+4
+00:00:11,647 --> 00:00:13,223
+y escribe el patrón de la guía.
+
+5
+00:00:19,725 --> 00:00:22,431
+La vista previa muestra cada
+cambio antes de aplicarlo.
+
+6
+00:00:26,862 --> 00:00:29,388
+Ahora todos los números
+de EE. UU. se leen igual.
+
+7
+00:00:31,700 --> 00:00:35,176
+En el Mac también puedes reetiquetar
+cell e iPhone como móvil.
+
+8
+00:00:37,400 --> 00:00:40,600
+Compact Contacts, en compactcontacts.com.
+

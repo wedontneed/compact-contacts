@@ -1,0 +1,141 @@
+1
+00:00:00,800 --> 00:00:02,665
+Same number, three formats.
+
+2
+00:00:02,935 --> 00:00:06,629
+Here's how to give every phone
+number in your contacts one format,
+
+3
+00:00:06,669 --> 00:00:07,605
+in a single pass.
+
+4
+00:00:10,300 --> 00:00:12,638
+On Mac, open the group
+you want to clean up.
+
+5
+00:00:13,820 --> 00:00:17,637
+These trade-fair leads came in with
+their numbers written in different ways.
+
+6
+00:00:18,500 --> 00:00:22,079
+Select all of them, and choose
+Bulk Edit from the Contact menu.
+
+7
+00:00:25,700 --> 00:00:28,241
+Pick Phone Numbers, then Find and replace.
+
+8
+00:00:31,000 --> 00:00:32,755
+Paste the pattern from the guide,
+
+9
+00:00:32,795 --> 00:00:35,637
+and type the new format,
+with dots between the groups.
+
+10
+00:00:38,000 --> 00:00:40,498
+Turn on Regular expression
+and Whole value.
+
+11
+00:00:44,400 --> 00:00:47,495
+Review Changes shows every
+number before and after.
+
+12
+00:00:47,765 --> 00:00:49,794
+Nothing is saved until you apply.
+
+13
+00:00:50,700 --> 00:00:53,923
+Apply, and every US number
+now reads the same way.
+
+14
+00:00:54,400 --> 00:00:57,562
+This pattern covers US
+and Canadian numbers only,
+
+15
+00:00:57,602 --> 00:01:00,098
+so the UK number keeps its own format.
+
+16
+00:01:02,800 --> 00:01:04,485
+Labels can be messy too.
+
+17
+00:01:04,755 --> 00:01:07,548
+Cell, iPhone, and mobile
+all mean the same thing.
+
+18
+00:01:08,200 --> 00:01:11,698
+Run Bulk Edit again and pick
+Relabel matching entries.
+
+19
+00:01:14,156 --> 00:01:18,144
+Match on the label, list the three names,
+and set the new label to mobile.
+
+20
+00:01:26,512 --> 00:01:27,849
+Review, then apply.
+
+21
+00:01:30,912 --> 00:01:33,747
+Now every number has one
+format and one label.
+
+22
+00:01:37,122 --> 00:01:40,018
+On iPhone, open the
+group from the Lists tab,
+
+23
+00:01:40,058 --> 00:01:43,287
+tap Select, then Select All,
+and choose Bulk Edit.
+
+24
+00:01:46,792 --> 00:01:49,193
+Choose Phone Numbers and Find and replace.
+
+25
+00:01:49,463 --> 00:01:53,483
+Turn on the same two switches, then
+enter the new format and the pattern.
+
+26
+00:01:58,039 --> 00:02:02,277
+The preview shows five numbers that will
+change, and two that stay as they are.
+
+27
+00:02:04,012 --> 00:02:07,478
+Apply the changes, and the cards
+match the ones on your Mac.
+
+28
+00:02:10,512 --> 00:02:13,795
+Bulk Edit runs on your device,
+and nothing is uploaded.
+
+29
+00:02:14,065 --> 00:02:17,266
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+30
+00:02:17,536 --> 00:02:20,925
+The step-by-step guides
+are at compactcontacts.com.
+

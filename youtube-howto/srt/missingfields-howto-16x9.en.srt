@@ -1,0 +1,109 @@
+1
+00:00:00,800 --> 00:00:04,026
+Before a trip or an outreach,
+check who you can actually reach.
+
+2
+00:00:04,296 --> 00:00:07,792
+Here's how to find contacts
+missing a phone number or an email,
+
+3
+00:00:07,832 --> 00:00:08,818
+and fill the gaps.
+
+4
+00:00:10,500 --> 00:00:13,939
+On Mac, the Smart Views in the
+sidebar do the searching for you.
+
+5
+00:00:14,900 --> 00:00:16,237
+Click Missing Phone.
+
+6
+00:00:17,200 --> 00:00:19,266
+Four contacts have no phone number.
+
+7
+00:00:20,600 --> 00:00:24,058
+Double-click the empty cell,
+type the number, and press Return.
+
+8
+00:00:24,800 --> 00:00:26,726
+The card leaves the list right away.
+
+9
+00:00:27,100 --> 00:00:29,136
+One more, and only two are left.
+
+10
+00:00:33,111 --> 00:00:35,103
+Missing Email works the same way.
+
+11
+00:00:39,319 --> 00:00:41,831
+Add the address, and the
+list gets shorter again.
+
+12
+00:00:43,819 --> 00:00:46,555
+Missing Company shows the
+cards without a company.
+
+13
+00:00:48,219 --> 00:00:51,714
+For a wider check, open Health
+Check from the Contact menu.
+
+14
+00:00:51,984 --> 00:00:54,745
+It scores your address book from 0 to 100.
+
+15
+00:00:56,019 --> 00:00:58,536
+It also lists cards
+with no name or company,
+
+16
+00:00:58,576 --> 00:01:00,557
+and phone numbers that look wrong.
+
+17
+00:01:07,333 --> 00:01:10,664
+On iPhone, open the Lists
+tab and tap Missing Phone.
+
+18
+00:01:13,219 --> 00:01:15,620
+Open a card, tap Edit, then Add Phone.
+
+19
+00:01:21,619 --> 00:01:23,807
+Save, and the card drops off the list.
+
+20
+00:01:26,026 --> 00:01:28,019
+Missing Email works the same way.
+
+21
+00:01:35,201 --> 00:01:37,913
+With every card you fill
+in, the count goes down.
+
+22
+00:01:38,619 --> 00:01:42,657
+Smart Views and Health Check run on
+your device, and nothing is uploaded.
+
+23
+00:01:42,927 --> 00:01:46,128
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+24
+00:01:46,398 --> 00:01:49,787
+The step-by-step guides
+are at compactcontacts.com.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,830 --> 00:00:02,530
+¿Vas a importar un archivo vCard?
+
+2
+00:00:03,050 --> 00:00:06,186
+En Limpieza, toca Importar
+vCard y elige el archivo.
+
+3
+00:00:12,783 --> 00:00:15,437
+Cada tarjeta se revisa
+antes de guardar nada.
+
+4
+00:00:18,563 --> 00:00:21,518
+Deja fuera los posibles
+duplicados e importa el resto.
+
+5
+00:00:28,573 --> 00:00:31,512
+En el Mac, la misma revisión
+se abre desde el menú Archivo.
+
+6
+00:00:32,723 --> 00:00:35,923
+Compact Contacts, en compactcontacts.com.
+

@@ -1,0 +1,31 @@
+1
+00:00:01,030 --> 00:00:03,292
+Une liste qui se met à jour toute seule ?
+
+2
+00:00:03,812 --> 00:00:05,686
+Dans Listes, touchez le bouton plus à côté
+
+3
+00:00:05,726 --> 00:00:07,464
+de Vues intelligentes et nommez la vue.
+
+4
+00:00:09,142 --> 00:00:12,583
+Ajoutez les règles : Ville est
+égal à Berlin, et Société existe.
+
+5
+00:00:22,797 --> 00:00:25,390
+Enregistrez : seuls les contacts
+correspondants apparaissent.
+
+6
+00:00:29,287 --> 00:00:32,210
+Sur Mac, passez à Au moins une
+condition pour élargir la vue.
+
+7
+00:00:33,475 --> 00:00:36,675
+Compact Contacts, sur compactcontacts.com.
+

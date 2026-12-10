@@ -1,0 +1,37 @@
+1
+00:00:00,300 --> 00:00:02,115
+Gleiche Nummer, drei Formate?
+
+2
+00:00:03,517 --> 00:00:06,132
+Kontakte auswählen, dann auf
+„Mehrfachbearbeitung“ tippen.
+
+3
+00:00:08,935 --> 00:00:11,252
+Wählen Sie „Telefonnummern“,
+dann „Suchen und Ersetzen“,
+
+4
+00:00:11,292 --> 00:00:13,223
+und geben Sie das Muster
+aus der Anleitung ein.
+
+5
+00:00:19,725 --> 00:00:22,431
+Die Vorschau zeigt jede Änderung,
+bevor Sie sie anwenden.
+
+6
+00:00:26,862 --> 00:00:29,388
+Jetzt sieht jede US-Nummer gleich aus.
+
+7
+00:00:31,700 --> 00:00:35,176
+Auf dem Mac können Sie cell und
+iPhone auch in Mobil umbenennen.
+
+8
+00:00:37,400 --> 00:00:40,600
+Compact Contacts, auf compactcontacts.com.
+

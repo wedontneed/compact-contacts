@@ -1,0 +1,152 @@
+1
+00:00:00,800 --> 00:00:02,665
+El mismo número, tres formatos.
+
+2
+00:00:02,935 --> 00:00:06,653
+Así se da un único formato a todos los
+números de teléfono de tus contactos,
+
+3
+00:00:06,693 --> 00:00:07,605
+en una sola pasada.
+
+4
+00:00:10,300 --> 00:00:12,638
+En el Mac, abre el grupo
+que quieres ordenar.
+
+5
+00:00:13,820 --> 00:00:15,688
+Estos contactos de una feria llegaron con
+
+6
+00:00:15,728 --> 00:00:17,597
+los números escritos de formas distintas.
+
+7
+00:00:18,500 --> 00:00:22,079
+Selecciónalos todos y elige Edición
+en lote… en el menú Contacto.
+
+8
+00:00:25,700 --> 00:00:28,241
+Elige Números de teléfono y
+luego Buscar y reemplazar.
+
+9
+00:00:31,000 --> 00:00:34,000
+Pega el patrón de la guía
+y escribe el nuevo formato,
+
+10
+00:00:34,040 --> 00:00:35,637
+con puntos entre los grupos.
+
+11
+00:00:38,000 --> 00:00:40,498
+Activa Expresión regular y Valor completo.
+
+12
+00:00:44,400 --> 00:00:47,495
+Revisar cambios muestra
+cada número antes y después.
+
+13
+00:00:47,765 --> 00:00:49,794
+No se guarda nada hasta que aplicas.
+
+14
+00:00:50,700 --> 00:00:53,923
+Aplica, y todos los números
+de EE. UU. se leen igual.
+
+15
+00:00:54,400 --> 00:00:57,145
+Este patrón solo cubre
+números de EE. UU. y Canadá,
+
+16
+00:00:57,185 --> 00:01:00,098
+así que el número del Reino
+Unido conserva su formato.
+
+17
+00:01:02,800 --> 00:01:04,485
+Las etiquetas también
+pueden estar desordenadas.
+
+18
+00:01:04,755 --> 00:01:07,548
+cell, iPhone y móvil significan lo mismo.
+
+19
+00:01:08,200 --> 00:01:11,698
+Vuelve a abrir Edición en lote y elige
+Reetiquetar las entradas coincidentes.
+
+20
+00:01:14,156 --> 00:01:15,312
+Compara con la etiqueta,
+
+21
+00:01:15,352 --> 00:01:18,104
+escribe los tres nombres y
+pon móvil como nueva etiqueta.
+
+22
+00:01:26,512 --> 00:01:27,849
+Revisa y luego aplica.
+
+23
+00:01:30,912 --> 00:01:33,747
+Ahora cada número tiene
+un formato y una etiqueta.
+
+24
+00:01:37,122 --> 00:01:40,428
+En el iPhone, abre el grupo
+en Listas, toca Seleccionar,
+
+25
+00:01:40,468 --> 00:01:43,287
+luego Seleccionar todo,
+y elige Edición en lote.
+
+26
+00:01:46,792 --> 00:01:49,193
+Elige Números de teléfono
+y Buscar y reemplazar.
+
+27
+00:01:49,463 --> 00:01:53,483
+Activa los mismos dos interruptores y
+escribe el nuevo formato y el patrón.
+
+28
+00:01:58,039 --> 00:02:00,118
+La vista previa muestra cinco números que
+
+29
+00:02:00,158 --> 00:02:02,237
+cambiarán y dos que se quedan como están.
+
+30
+00:02:04,012 --> 00:02:07,478
+Aplica los cambios, y las fichas
+coinciden con las de tu Mac.
+
+31
+00:02:10,512 --> 00:02:13,795
+Edición en lote funciona en tu
+dispositivo y no se sube nada.
+
+32
+00:02:14,065 --> 00:02:17,266
+Compact Contacts, para Mac, iPhone y iPad.
+
+33
+00:02:17,536 --> 00:02:20,925
+Las guías paso a paso están
+en compactcontacts.com.
+

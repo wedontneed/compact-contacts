@@ -1,0 +1,102 @@
+1
+00:00:00,800 --> 00:00:04,026
+Seyahatten ya da toplu iletişimden önce,
+kime ulaşabildiğinizi kontrol edin.
+
+2
+00:00:04,296 --> 00:00:08,858
+Telefonu ya da e-postası eksik kişileri
+bulup, boşlukları doldurmayı gösterelim.
+
+3
+00:00:10,500 --> 00:00:13,939
+Mac'te kenar çubuğundaki Akıllı
+Görünümler aramayı sizin yerinize yapar.
+
+4
+00:00:14,900 --> 00:00:16,237
+Telefonu Eksik'e tıklayın.
+
+5
+00:00:17,200 --> 00:00:19,266
+Dört kişinin telefon numarası yok.
+
+6
+00:00:20,600 --> 00:00:24,058
+Boş hücreye çift tıklayın,
+numarayı yazın ve Return'e basın.
+
+7
+00:00:24,800 --> 00:00:26,726
+Kart hemen listeden çıkar.
+
+8
+00:00:27,100 --> 00:00:29,136
+Bir tane daha, ve yalnızca iki kişi kalır.
+
+9
+00:00:33,111 --> 00:00:35,103
+E-postası Eksik de aynı şekilde çalışır.
+
+10
+00:00:39,319 --> 00:00:41,831
+Adresi ekleyin, liste yine kısalır.
+
+11
+00:00:43,819 --> 00:00:46,555
+Şirketi Eksik, şirketi
+olmayan kartları gösterir.
+
+12
+00:00:48,219 --> 00:00:51,714
+Daha geniş bir kontrol için Kişi
+menüsünden Sağlık Kontrolü'nü açın.
+
+13
+00:00:51,984 --> 00:00:54,745
+Adres defterinize 0 ile 100
+arasında bir puan verir.
+
+14
+00:00:56,019 --> 00:01:00,597
+Ayrıca adı veya şirketi olmayan kartları,
+hatalı görünen telefonları da listeler.
+
+15
+00:01:07,333 --> 00:01:10,664
+iPhone'da Listeler sekmesini
+açın ve Telefonu Eksik'e dokunun.
+
+16
+00:01:13,219 --> 00:01:15,620
+Bir kartı açın, Düzenle'ye,
+sonra Telefon Ekle'ye dokunun.
+
+17
+00:01:21,619 --> 00:01:23,807
+Kaydedin, kart listeden düşer.
+
+18
+00:01:26,026 --> 00:01:28,019
+E-postası Eksik de aynı şekilde çalışır.
+
+19
+00:01:35,201 --> 00:01:37,913
+Doldurduğunuz her kartla
+birlikte sayı azalır.
+
+20
+00:01:38,619 --> 00:01:42,657
+Akıllı Görünümler ve Sağlık Kontrolü
+cihazınızda çalışır, hiçbir şey yüklenmez.
+
+21
+00:01:42,927 --> 00:01:46,128
+Compact Contacts; Mac,
+iPhone ve iPad için.
+
+22
+00:01:46,398 --> 00:01:49,787
+Adım adım rehberler
+compactcontacts.com adresinde.
+

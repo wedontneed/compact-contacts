@@ -1,0 +1,40 @@
+1
+00:00:00,300 --> 00:00:02,040
+Deleted the wrong contact?
+
+2
+00:00:02,350 --> 00:00:03,458
+Bring it back.
+
+3
+00:00:07,993 --> 00:00:10,607
+Open Clean Up, then Backup,
+then What Changed.
+
+4
+00:00:14,515 --> 00:00:16,488
+The deleted card is listed there.
+
+5
+00:00:17,148 --> 00:00:18,883
+Tap Restore, and it's back.
+
+6
+00:00:20,906 --> 00:00:23,464
+A changed field can be
+reverted the same way.
+
+7
+00:00:27,500 --> 00:00:29,926
+This works when Keep
+a daily history is on.
+
+8
+00:00:32,250 --> 00:00:36,388
+Turn it on before a cleanup,
+and back up every contact with one tap.
+
+9
+00:00:37,600 --> 00:00:40,800
+Compact Contacts, at compactcontacts.com.
+

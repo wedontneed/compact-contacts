@@ -1,0 +1,123 @@
+1
+00:00:00,800 --> 00:00:02,474
+Brauchen Sie Ihre Kontakte in einer
+
+2
+00:00:02,514 --> 00:00:04,532
+Tabelle oder als Datei
+für eine andere App?
+
+3
+00:00:04,922 --> 00:00:08,311
+So exportieren Sie genau die
+Kontakte und Felder, die Sie möchten.
+
+4
+00:00:11,600 --> 00:00:13,432
+Öffnen Sie auf dem Mac
+eine intelligente Ansicht
+
+5
+00:00:13,472 --> 00:00:15,184
+oder wählen Sie die
+gewünschten Kontakte aus.
+
+6
+00:00:15,640 --> 00:00:18,109
+Wählen Sie dann im Menü „Ablage“
+den Befehl „Exportzentrale…“.
+
+7
+00:00:20,200 --> 00:00:23,054
+Wählen Sie den Umfang,
+hier die intelligente Ansicht,
+
+8
+00:00:23,094 --> 00:00:25,169
+und das Format: CSV, Excel oder vCard.
+
+9
+00:00:26,920 --> 00:00:29,679
+Für eine Tabelle wählen Sie,
+welche Felder enthalten sind.
+
+10
+00:00:30,840 --> 00:00:33,032
+„Separate Spalten“ gibt
+jeder Telefonnummer
+
+11
+00:00:33,072 --> 00:00:34,626
+und E-Mail eine eigene Spalte.
+
+12
+00:00:35,036 --> 00:00:37,821
+„Überprüfen“ zeigt die Anzahl
+und die Datenschutzdetails,
+
+13
+00:00:37,861 --> 00:00:39,284
+bevor etwas geschrieben wird.
+
+14
+00:00:40,236 --> 00:00:42,100
+Wählen Sie einen
+Speicherort und sichern Sie.
+
+15
+00:00:46,776 --> 00:00:50,861
+Die Datei öffnet sich in Excel oder
+Numbers, mit einem Kontakt pro Zeile.
+
+16
+00:00:55,971 --> 00:00:58,226
+Bei einer vCard entscheiden
+Sie über die Notizen.
+
+17
+00:00:58,611 --> 00:01:00,465
+Notizen können private Details enthalten,
+
+18
+00:01:00,505 --> 00:01:02,543
+daher bleibt
+„Kontaktnotizen einbeziehen“ aus,
+
+19
+00:01:02,583 --> 00:01:04,437
+es sei denn, Sie vertrauen dem Empfänger.
+
+20
+00:01:09,631 --> 00:01:11,644
+Öffnen Sie auf dem iPhone
+die intelligente Ansicht
+
+21
+00:01:11,684 --> 00:01:13,530
+und dann unter „Aufräumen“
+die Exportzentrale.
+
+22
+00:01:20,011 --> 00:01:22,954
+Wählen Sie den Umfang,
+CSV und die Felder „Geschäftlich“.
+
+23
+00:01:28,971 --> 00:01:31,236
+Überprüfen und dann die Datei
+in der Dateien-App sichern.
+
+24
+00:01:38,191 --> 00:01:41,561
+Der Export entsteht auf Ihrem
+Gerät, nichts wird hochgeladen.
+
+25
+00:01:41,911 --> 00:01:45,112
+Compact Contacts für Mac, iPhone und iPad.
+
+26
+00:01:45,462 --> 00:01:48,851
+Die Schritt-für-Schritt-Anleitungen
+finden Sie auf compactcontacts.com.
+

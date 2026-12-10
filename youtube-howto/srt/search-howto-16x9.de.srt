@@ -1,0 +1,105 @@
+1
+00:00:00,800 --> 00:00:02,983
+Sie kennen das Unternehmen,
+aber nicht den Namen?
+
+2
+00:00:03,333 --> 00:00:05,972
+So durchsuchen Sie Ihre
+Kontakte nach Unternehmen,
+
+3
+00:00:06,012 --> 00:00:07,721
+Ort, Telefonnummer oder Notizen.
+
+4
+00:00:09,275 --> 00:00:12,006
+Klicken Sie auf dem Mac in das
+Suchfeld und beginnen Sie zu tippen.
+
+5
+00:00:14,175 --> 00:00:16,513
+Mit jedem Buchstaben
+wird die Liste kürzer.
+
+6
+00:00:18,325 --> 00:00:21,299
+Geben Sie ein Unternehmen ein,
+und alle, die dort arbeiten, erscheinen.
+
+7
+00:00:21,669 --> 00:00:23,368
+Ein Ort funktioniert genauso.
+
+8
+00:00:24,919 --> 00:00:27,140
+Telefonnummern können Sie
+in jedem Format eingeben.
+
+9
+00:00:29,169 --> 00:00:31,610
+Klammern, Bindestriche und
+Leerzeichen spielen keine Rolle.
+
+10
+00:00:35,069 --> 00:00:37,073
+Notizen werden erst durchsucht,
+wenn Sie es möchten.
+
+11
+00:00:40,069 --> 00:00:41,729
+Aktivieren Sie „Notizen durchsuchen“,
+
+12
+00:00:41,769 --> 00:00:44,670
+und „Lisbon“ findet die zwei Kontakte,
+deren Notizen es erwähnen.
+
+13
+00:00:45,230 --> 00:00:46,474
+Zu viele Ergebnisse?
+
+14
+00:00:50,480 --> 00:00:53,282
+Setzen Sie das Wort in Anführungszeichen,
+dann bleiben nur exakte Treffer.
+
+15
+00:00:58,130 --> 00:01:00,682
+Drücken Sie Befehl-K,
+um die Befehlspalette zu öffnen.
+
+16
+00:01:03,230 --> 00:01:07,418
+Sie findet Befehle wie „Exportzentrale“
+und springt direkt zu jedem Kontakt.
+
+17
+00:01:16,130 --> 00:01:18,769
+Öffnen Sie auf dem iPhone den
+Tab „Suchen“ und tippen Sie.
+
+18
+00:01:25,930 --> 00:01:29,695
+Die Chips unter dem Feld grenzen die
+Suche auf ein Feld ein, etwa „Ort“.
+
+19
+00:01:35,680 --> 00:01:38,268
+Telefonnummern und Anführungszeichen
+funktionieren wie auf dem Mac.
+
+20
+00:01:49,142 --> 00:01:52,546
+Die Suche läuft auf Ihrem Gerät,
+Ihre Kontakte verlassen es nie.
+
+21
+00:01:52,896 --> 00:01:56,097
+Compact Contacts für Mac, iPhone und iPad.
+
+22
+00:01:56,447 --> 00:01:59,836
+Die Schritt-für-Schritt-Anleitungen
+finden Sie auf compactcontacts.com.
+

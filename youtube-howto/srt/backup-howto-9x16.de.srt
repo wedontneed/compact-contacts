@@ -1,0 +1,41 @@
+1
+00:00:00,300 --> 00:00:02,040
+Den falschen Kontakt gelöscht?
+
+2
+00:00:02,350 --> 00:00:03,458
+Hol ihn zurück.
+
+3
+00:00:07,993 --> 00:00:10,607
+Öffne „Aufräumen“, dann „Backup“,
+dann „Was sich geändert hat“.
+
+4
+00:00:14,515 --> 00:00:16,488
+Dort steht die gelöschte Karte.
+
+5
+00:00:17,148 --> 00:00:18,883
+Tippe auf „Wiederherstellen“,
+und sie ist wieder da.
+
+6
+00:00:20,906 --> 00:00:23,464
+Ein geändertes Feld lässt
+sich genauso zurücksetzen.
+
+7
+00:00:27,500 --> 00:00:29,926
+Das funktioniert, wenn „Täglichen
+Verlauf führen“ eingeschaltet ist.
+
+8
+00:00:32,250 --> 00:00:36,388
+Schalte es vor dem Aufräumen ein und
+sichere alle Kontakte mit einem Tipp.
+
+9
+00:00:37,600 --> 00:00:40,800
+Compact Contacts, auf compactcontacts.com.
+

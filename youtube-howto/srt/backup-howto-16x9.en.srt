@@ -1,0 +1,116 @@
+1
+00:00:00,800 --> 00:00:02,821
+Before a big cleanup, take a backup.
+
+2
+00:00:03,091 --> 00:00:06,646
+Here's how to back up your contacts,
+see what changed, and undo it.
+
+3
+00:00:08,200 --> 00:00:10,639
+On Mac, open Backup from the File menu.
+
+4
+00:00:12,455 --> 00:00:16,023
+Back Up All Contacts saves
+every card in one vCard file,
+
+5
+00:00:16,063 --> 00:00:17,925
+wherever you want to keep it.
+
+6
+00:00:19,255 --> 00:00:21,280
+Then turn on Keep a daily history.
+
+7
+00:00:21,550 --> 00:00:25,940
+On each day something changes,
+an encrypted backup is saved on this Mac.
+
+8
+00:00:26,755 --> 00:00:27,904
+Now the cleanup.
+
+9
+00:00:31,250 --> 00:00:35,796
+Here, a job title is cleared,
+and a contact is deleted by mistake.
+
+10
+00:00:39,945 --> 00:00:42,608
+Open the Backup window
+again, then What Changed.
+
+11
+00:00:42,878 --> 00:00:46,161
+It compares your contacts with
+the backup, field by field.
+
+12
+00:00:49,790 --> 00:00:52,827
+Each field shows what it was
+before, and what it is now.
+
+13
+00:00:53,090 --> 00:00:55,061
+Revert puts the old value back.
+
+14
+00:00:55,690 --> 00:00:58,760
+The deleted card is listed
+under Removed Contacts.
+
+15
+00:00:59,190 --> 00:01:01,268
+One click on Restore, and it's back.
+
+16
+00:01:06,982 --> 00:01:10,075
+Restoring a backup only adds
+the cards that are missing.
+
+17
+00:01:10,345 --> 00:01:13,702
+Here, everything is already back,
+so nothing is added twice.
+
+18
+00:01:18,182 --> 00:01:20,837
+On iPhone, Backup is in the Clean Up tab.
+
+19
+00:01:23,829 --> 00:01:27,470
+One tap on Back Up All Contacts
+saves the file in Files.
+
+20
+00:01:30,107 --> 00:01:33,359
+Turn on Keep a daily history,
+then clean up as usual.
+
+21
+00:01:42,472 --> 00:01:45,903
+What Changed lists the removed
+card and the field that changed.
+
+22
+00:01:49,437 --> 00:01:51,545
+Restore the card, and revert the field.
+
+23
+00:01:59,982 --> 00:02:03,553
+The daily history is encrypted,
+and it stays on your device.
+
+24
+00:02:03,823 --> 00:02:07,024
+Compact Contacts,
+for Mac, iPhone and iPad.
+
+25
+00:02:07,294 --> 00:02:10,683
+The step-by-step guides
+are at compactcontacts.com.
+

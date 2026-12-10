@@ -1,0 +1,132 @@
+1
+00:00:00,800 --> 00:00:03,124
+Manche Listen sollten sich
+selbst aktuell halten.
+
+2
+00:00:03,474 --> 00:00:05,372
+So erstellen Sie eine
+intelligente Ansicht,
+
+3
+00:00:05,412 --> 00:00:07,955
+die nur die Kontakte zeigt,
+die Ihren Regeln entsprechen.
+
+4
+00:00:08,515 --> 00:00:10,348
+Wählen Sie auf dem Mac im
+Menü „Kontakt“ den Befehl
+
+5
+00:00:10,388 --> 00:00:12,520
+„Neue intelligente Ansicht…“
+und geben Sie ihr einen Namen.
+
+6
+00:00:15,500 --> 00:00:17,913
+Die Spalten, die Sie gerade sehen,
+werden mit der Ansicht gesichert.
+
+7
+00:00:18,500 --> 00:00:21,064
+Fügen Sie eine Bedingung hinzu:
+Stadt, Ist gleich, Berlin.
+
+8
+00:00:26,549 --> 00:00:29,591
+Dann als zweite Bedingung:
+Unternehmen, Vorhanden.
+
+9
+00:00:31,823 --> 00:00:35,151
+Bei „Alle Bedingungen“ muss ein
+Kontakt jede Regel erfüllen.
+
+10
+00:00:35,521 --> 00:00:39,500
+Sichern – und die Ansicht zeigt nur die
+zwei Berliner Kontakte mit Unternehmen.
+
+11
+00:00:42,270 --> 00:00:43,879
+Zum Erweitern klicken Sie
+mit der rechten Maustaste auf
+
+12
+00:00:43,919 --> 00:00:45,619
+die Ansicht und wählen
+„Intelligente Ansicht bearbeiten…“.
+
+13
+00:00:46,787 --> 00:00:49,156
+Wechseln Sie zu
+„Mindestens eine Bedingung“,
+
+14
+00:00:49,196 --> 00:00:50,948
+dann reicht eine passende Regel.
+
+15
+00:00:51,508 --> 00:00:54,961
+Jetzt erscheinen alle in Berlin
+und alle mit einem Unternehmen.
+
+16
+00:00:57,731 --> 00:00:59,483
+Intelligente Ansichten sind keine Tags.
+
+17
+00:00:59,833 --> 00:01:03,454
+Ein Tag wird an den Kontakten gespeichert
+und mit Ihrem Account synchronisiert,
+
+18
+00:01:03,494 --> 00:01:06,552
+eine intelligente Ansicht speichert
+nur ihre Regeln und ihr Layout.
+
+19
+00:01:09,362 --> 00:01:11,399
+Öffnen Sie auf dem iPhone
+„Listen“ und tippen Sie
+
+20
+00:01:11,439 --> 00:01:13,563
+auf das Pluszeichen neben
+„Intelligente Ansichten“.
+
+21
+00:01:14,123 --> 00:01:16,857
+Benennen Sie die Ansicht und fügen
+Sie dieselben zwei Bedingungen hinzu.
+
+22
+00:01:25,024 --> 00:01:28,372
+„Alle Bedingungen“ ist ausgewählt,
+also müssen beide Regeln zutreffen.
+
+23
+00:01:31,049 --> 00:01:33,256
+Sichern – und die neue
+Ansicht erscheint in „Listen“.
+
+24
+00:01:36,591 --> 00:01:38,882
+Öffnen Sie sie, um dieselben
+zwei Kontakte zu sehen.
+
+25
+00:01:41,652 --> 00:01:44,891
+Intelligente Ansichten laufen auf
+Ihrem Gerät, nichts wird hochgeladen.
+
+26
+00:01:45,241 --> 00:01:48,442
+Compact Contacts für Mac, iPhone und iPad.
+
+27
+00:01:48,792 --> 00:01:52,181
+Die Schritt-für-Schritt-Anleitungen
+finden Sie auf compactcontacts.com.
+

@@ -1,0 +1,101 @@
+1
+00:00:00,800 --> 00:00:04,087
+Eine vCard-Datei von einer
+Messe oder einem alten Telefon?
+
+2
+00:00:04,437 --> 00:00:07,442
+So importieren Sie sie sicher,
+mit einer Vorschau vorab.
+
+3
+00:00:10,275 --> 00:00:12,174
+Wählen Sie auf dem Mac
+im Menü „Ablage“ den
+
+4
+00:00:12,214 --> 00:00:14,297
+Befehl „vCard importieren…“
+und dann die Datei.
+
+5
+00:00:14,707 --> 00:00:16,414
+Noch wird nichts importiert.
+
+6
+00:00:19,057 --> 00:00:22,094
+„vCard-Import überprüfen“
+zeigt jede Karte in der Datei.
+
+7
+00:00:22,444 --> 00:00:25,038
+Sie wählen auch das Konto,
+in das die Karten gehen.
+
+8
+00:00:25,558 --> 00:00:28,189
+Jede Karte ist als „Bereit“
+markiert oder erhält eine Warnung.
+
+9
+00:00:29,208 --> 00:00:32,602
+Chloe Bennett ist vielleicht schon in
+Ihren Kontakten, also lassen Sie sie weg.
+
+10
+00:00:33,122 --> 00:00:35,162
+Entfernen Sie das Häkchen bei jeder
+weiteren Karte, die Sie nicht möchten.
+
+11
+00:00:36,322 --> 00:00:37,721
+Klicken Sie dann auf „Importieren“.
+
+12
+00:00:38,972 --> 00:00:41,958
+Die Übersicht zeigt, was importiert
+und was übersprungen wurde.
+
+13
+00:00:47,672 --> 00:00:49,406
+Rutscht trotzdem ein Duplikat durch,
+
+14
+00:00:49,446 --> 00:00:52,906
+zeigt unser Video zum Zusammenführen
+von Duplikaten, wie Sie es beheben.
+
+15
+00:00:55,716 --> 00:00:59,046
+Öffnen Sie auf dem iPhone „Aufräumen“
+und tippen Sie auf „vCard importieren“.
+
+16
+00:01:00,116 --> 00:01:03,162
+Wählen Sie das Konto und dann
+die Datei in der Dateien-App.
+
+17
+00:01:16,966 --> 00:01:19,916
+„Erfordert Aufmerksamkeit“ zeigt
+nur die Karten mit einer Warnung.
+
+18
+00:01:23,916 --> 00:01:26,476
+Lassen Sie weg, was Sie nicht möchten,
+und importieren Sie den Rest.
+
+19
+00:01:37,616 --> 00:01:40,721
+Die Datei wird auf Ihrem Gerät
+gelesen, nichts wird hochgeladen.
+
+20
+00:01:41,071 --> 00:01:44,273
+Compact Contacts für Mac, iPhone und iPad.
+
+21
+00:01:44,623 --> 00:01:48,012
+Die Schritt-für-Schritt-Anleitungen
+finden Sie auf compactcontacts.com.
+

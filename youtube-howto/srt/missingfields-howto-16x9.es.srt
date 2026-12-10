@@ -1,0 +1,121 @@
+1
+00:00:00,800 --> 00:00:02,409
+Antes de un viaje o de
+una campaña de contacto,
+
+2
+00:00:02,449 --> 00:00:03,986
+comprueba a quién puedes
+localizar de verdad.
+
+3
+00:00:04,296 --> 00:00:07,642
+Así puedes encontrar los contactos
+sin teléfono o sin correo electrónico,
+
+4
+00:00:07,682 --> 00:00:08,818
+y completar lo que falta.
+
+5
+00:00:10,500 --> 00:00:13,939
+En Mac, las Vistas inteligentes
+de la barra lateral buscan por ti.
+
+6
+00:00:14,900 --> 00:00:16,237
+Haz clic en Sin teléfono.
+
+7
+00:00:17,200 --> 00:00:19,266
+Cuatro contactos no
+tienen número de teléfono.
+
+8
+00:00:20,600 --> 00:00:24,058
+Haz doble clic en la celda vacía,
+escribe el número y pulsa Retorno.
+
+9
+00:00:24,800 --> 00:00:26,726
+La tarjeta sale de la lista al momento.
+
+10
+00:00:27,100 --> 00:00:29,136
+Una más, y solo quedan dos.
+
+11
+00:00:33,111 --> 00:00:35,103
+Correo electrónico
+faltante funciona igual.
+
+12
+00:00:39,319 --> 00:00:41,831
+Añade la dirección, y la
+lista vuelve a acortarse.
+
+13
+00:00:43,819 --> 00:00:46,555
+Sin empresa muestra las
+tarjetas que no tienen empresa.
+
+14
+00:00:48,219 --> 00:00:51,714
+Para una revisión más amplia, abre
+Revisión de salud en el menú Contacto.
+
+15
+00:00:51,984 --> 00:00:54,745
+Puntúa tu agenda de 0 a 100.
+
+16
+00:00:56,019 --> 00:00:58,547
+También muestra tarjetas
+sin nombre ni empresa,
+
+17
+00:00:58,587 --> 00:01:00,557
+y teléfonos que parecen incorrectos.
+
+18
+00:01:07,333 --> 00:01:10,664
+En iPhone, abre la pestaña
+Listas y toca Sin teléfono.
+
+19
+00:01:13,219 --> 00:01:15,620
+Abre una tarjeta, toca Editar
+y luego Agregar teléfono.
+
+20
+00:01:21,619 --> 00:01:23,807
+Guarda, y la tarjeta sale de la lista.
+
+21
+00:01:26,026 --> 00:01:28,019
+Correo electrónico
+faltante funciona igual.
+
+22
+00:01:35,201 --> 00:01:37,913
+Con cada tarjeta que
+completas, el número baja.
+
+23
+00:01:38,619 --> 00:01:41,827
+Las Vistas inteligentes y la Revisión
+de salud funcionan en tu dispositivo,
+
+24
+00:01:41,867 --> 00:01:42,617
+y no se sube nada.
+
+25
+00:01:42,927 --> 00:01:46,128
+Compact Contacts, para Mac, iPhone y iPad.
+
+26
+00:01:46,398 --> 00:01:49,787
+Las guías paso a paso están
+en compactcontacts.com.
+

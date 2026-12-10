@@ -1,0 +1,86 @@
+1
+00:00:00,800 --> 00:00:06,310
+İş kişileri Gmail'de, aile iCloud'da,
+şirket rehberi Exchange'de mi?
+
+2
+00:00:06,660 --> 00:00:08,992
+Hepsini tek yerden yönetmeyi gösterelim.
+
+3
+00:00:09,512 --> 00:00:14,233
+Mac'te her hesap kenar çubuğunda
+kendi rengi ve sayısıyla görünür.
+
+4
+00:00:14,603 --> 00:00:16,776
+Yalnızca o hesabın kişilerini
+görmek için birine tıklayın.
+
+5
+00:00:20,843 --> 00:00:23,231
+Bu Exchange rehberi salt okunur.
+
+6
+00:00:25,003 --> 00:00:28,836
+Kartlarında 'Bu kişi düzenlenemiyor.'
+yazar ve Düzenle düğmesi kapalıdır.
+
+7
+00:00:31,203 --> 00:00:34,692
+Tüm Kişiler'e tıklayın; bütün
+hesaplar yeniden tek tabloda.
+
+8
+00:00:35,062 --> 00:00:38,471
+Bir kart seçin; Hesaplar bölümü
+kartın nerede durduğunu gösterir.
+
+9
+00:00:41,241 --> 00:00:44,254
+Yeni kişi eklerken
+kaydedileceği hesabı seçin.
+
+10
+00:00:49,242 --> 00:00:50,931
+Burada kart Gmail'e kaydediliyor.
+
+11
+00:00:53,342 --> 00:00:55,845
+Kaydedin; uygulama kartın
+nereye gittiğini söyler.
+
+12
+00:01:05,012 --> 00:01:08,339
+iPhone'da hesaplarınız
+Listeler sekmesinin altında.
+
+13
+00:01:12,712 --> 00:01:16,545
+Salt okunur rehberdeki kartlar
+Düzenle düğmesi olmadan açılır.
+
+14
+00:01:22,812 --> 00:01:25,157
+Gmail'i açın ve artı düğmesine dokunun.
+
+15
+00:01:28,312 --> 00:01:31,810
+Önce hesabı seçin; yeni kartın
+nereye gideceğini hep bilirsiniz.
+
+16
+00:01:46,950 --> 00:01:51,974
+Compact Contacts cihazınızdaki
+hesaplarla çalışır, hiçbir şey yüklenmez.
+
+17
+00:01:52,324 --> 00:01:55,526
+Compact Contacts; Mac,
+iPhone ve iPad için.
+
+18
+00:01:55,876 --> 00:01:59,265
+Adım adım rehberler
+compactcontacts.com adresinde.
+

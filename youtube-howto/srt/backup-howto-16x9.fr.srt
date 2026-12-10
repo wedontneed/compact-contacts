@@ -1,0 +1,129 @@
+1
+00:00:00,800 --> 00:00:02,821
+Avant un grand nettoyage,
+faites une sauvegarde.
+
+2
+00:00:03,091 --> 00:00:06,646
+Voici comment sauvegarder vos contacts,
+voir ce qui a changé et l’annuler.
+
+3
+00:00:08,200 --> 00:00:10,639
+Sur Mac, ouvrez Sauvegarde
+depuis le menu Fichier.
+
+4
+00:00:12,455 --> 00:00:16,534
+Sauvegarder tous les contacts enregistre
+chaque fiche dans un seul fichier vCard,
+
+5
+00:00:16,574 --> 00:00:17,925
+à l’endroit de votre choix.
+
+6
+00:00:19,255 --> 00:00:21,280
+Activez ensuite Conserver
+un historique quotidien.
+
+7
+00:00:21,550 --> 00:00:23,347
+Chaque jour où quelque chose change,
+
+8
+00:00:23,387 --> 00:00:25,900
+une sauvegarde chiffrée
+est enregistrée sur ce Mac.
+
+9
+00:00:26,755 --> 00:00:27,904
+Place au nettoyage.
+
+10
+00:00:31,250 --> 00:00:35,796
+Ici, un intitulé de poste est effacé,
+et un contact est supprimé par erreur.
+
+11
+00:00:39,945 --> 00:00:42,608
+Rouvrez la fenêtre Sauvegarde,
+puis Ce qui a changé.
+
+12
+00:00:42,878 --> 00:00:46,161
+Vos contacts y sont comparés à
+la sauvegarde, champ par champ.
+
+13
+00:00:49,790 --> 00:00:52,827
+Chaque champ montre sa valeur
+d’avant et sa valeur actuelle.
+
+14
+00:00:53,090 --> 00:00:55,061
+Rétablir remet l’ancienne valeur.
+
+15
+00:00:55,690 --> 00:00:58,760
+La fiche supprimée apparaît
+sous Contacts supprimés.
+
+16
+00:00:59,190 --> 00:01:01,268
+Un clic sur Restaurer,
+et elle est de retour.
+
+17
+00:01:06,982 --> 00:01:10,075
+Restaurer une sauvegarde n’ajoute
+que les fiches manquantes.
+
+18
+00:01:10,345 --> 00:01:13,702
+Ici, tout est déjà revenu,
+donc rien n’est ajouté en double.
+
+19
+00:01:18,182 --> 00:01:20,837
+Sur iPhone, Sauvegarde se
+trouve dans l’onglet Nettoyage.
+
+20
+00:01:23,829 --> 00:01:27,470
+Sauvegarder tous les contacts enregistre
+le fichier dans Fichiers, d’un toucher.
+
+21
+00:01:30,107 --> 00:01:31,753
+Activez Conserver un historique quotidien,
+
+22
+00:01:31,793 --> 00:01:33,319
+puis faites le ménage comme d’habitude.
+
+23
+00:01:42,472 --> 00:01:45,903
+Ce qui a changé liste la fiche
+supprimée et le champ modifié.
+
+24
+00:01:49,437 --> 00:01:51,545
+Restaurez la fiche,
+et rétablissez le champ.
+
+25
+00:01:59,982 --> 00:02:03,553
+L’historique quotidien est chiffré
+et reste sur votre appareil.
+
+26
+00:02:03,823 --> 00:02:07,024
+Compact Contacts,
+pour Mac, iPhone et iPad.
+
+27
+00:02:07,294 --> 00:02:10,683
+Les guides pas à pas sont
+sur compactcontacts.com.
+

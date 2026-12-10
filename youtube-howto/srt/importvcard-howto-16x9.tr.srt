@@ -1,0 +1,97 @@
+1
+00:00:00,800 --> 00:00:04,087
+Bir fuardan ya da eski bir
+telefondan vCard dosyası mı geldi?
+
+2
+00:00:04,437 --> 00:00:07,442
+Önce önizleyerek güvenle
+içe aktarmayı gösterelim.
+
+3
+00:00:10,275 --> 00:00:14,337
+Mac'te Dosya menüsünden vCard İçe
+Aktar…'ı seçin ve dosyayı seçin.
+
+4
+00:00:14,707 --> 00:00:16,414
+Henüz hiçbir şey içe aktarılmaz.
+
+5
+00:00:19,057 --> 00:00:22,094
+vCard İçe Aktarımını İncele,
+dosyadaki her kartı gösterir.
+
+6
+00:00:22,444 --> 00:00:25,038
+Kartların gideceği
+hesabı da siz seçersiniz.
+
+7
+00:00:25,558 --> 00:00:28,189
+Her kart Hazır olarak
+işaretlenir ya da bir uyarı alır.
+
+8
+00:00:29,208 --> 00:00:32,602
+Chloe Bennett kişilerinizde zaten
+olabilir, onu dışarıda bırakın.
+
+9
+00:00:33,122 --> 00:00:35,162
+İstemediğiniz diğer
+kartların işaretini kaldırın.
+
+10
+00:00:36,322 --> 00:00:37,721
+Sonra İçe Aktar'a tıklayın.
+
+11
+00:00:38,972 --> 00:00:41,958
+Özet, neyin içe aktarıldığını
+ve neyin atlandığını gösterir.
+
+12
+00:00:47,672 --> 00:00:49,259
+Yine de bir yineleme girerse,
+
+13
+00:00:49,299 --> 00:00:52,906
+yinelenenleri birleştirme videomuz
+nasıl düzelteceğinizi gösterir.
+
+14
+00:00:55,716 --> 00:00:59,046
+iPhone'da Temizlik'i açın ve
+vCard İçe Aktar'a dokunun.
+
+15
+00:01:00,116 --> 00:01:03,162
+Hesabı seçin, sonra
+dosyayı Dosyalar'dan seçin.
+
+16
+00:01:16,966 --> 00:01:19,916
+İnceleme Gerekenler yalnızca
+uyarı alan kartları gösterir.
+
+17
+00:01:23,916 --> 00:01:26,476
+İstemediklerinizi dışarıda
+bırakın, gerisini içe aktarın.
+
+18
+00:01:37,616 --> 00:01:40,721
+Dosya cihazınızda okunur,
+hiçbir şey yüklenmez.
+
+19
+00:01:41,071 --> 00:01:44,273
+Compact Contacts; Mac,
+iPhone ve iPad için.
+
+20
+00:01:44,623 --> 00:01:48,012
+Adım adım rehberler
+compactcontacts.com adresinde.
+

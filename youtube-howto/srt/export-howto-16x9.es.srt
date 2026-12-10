@@ -1,0 +1,102 @@
+1
+00:00:00,800 --> 00:00:04,572
+¿Necesitas tus contactos en una hoja de
+cálculo o en un archivo para otra app?
+
+2
+00:00:04,922 --> 00:00:08,311
+Así se exportan exactamente los
+contactos y campos que quieres.
+
+3
+00:00:11,600 --> 00:00:15,224
+En el Mac, abre una vista inteligente
+o selecciona los contactos que quieras.
+
+4
+00:00:15,640 --> 00:00:18,109
+Luego elige Centro de
+exportación… en el menú Archivo.
+
+5
+00:00:20,200 --> 00:00:22,965
+Elige el ámbito, aquí
+la vista inteligente,
+
+6
+00:00:23,005 --> 00:00:25,169
+y el formato: CSV, Excel o vCard.
+
+7
+00:00:26,920 --> 00:00:29,679
+Para una hoja de cálculo,
+elige qué campos incluir.
+
+8
+00:00:30,840 --> 00:00:34,666
+Columnas separadas da a cada
+teléfono y correo su propia columna.
+
+9
+00:00:35,036 --> 00:00:39,324
+Revisar muestra el recuento y los detalles
+de privacidad antes de escribir nada.
+
+10
+00:00:40,236 --> 00:00:42,100
+Elige una ubicación y guarda.
+
+11
+00:00:46,776 --> 00:00:50,861
+El archivo se abre en Excel o
+Numbers, con un contacto por fila.
+
+12
+00:00:55,971 --> 00:00:58,226
+Para un vCard, decide
+qué hacer con las notas.
+
+13
+00:00:58,611 --> 00:01:00,450
+Las notas pueden contener datos privados,
+
+14
+00:01:00,490 --> 00:01:02,237
+así que Incluir notas de contacto queda
+
+15
+00:01:02,277 --> 00:01:04,437
+desactivado salvo que
+confíes en el destinatario.
+
+16
+00:01:09,631 --> 00:01:11,585
+En el iPhone, abre la vista inteligente y
+
+17
+00:01:11,625 --> 00:01:13,530
+luego Centro de exportación en Limpieza.
+
+18
+00:01:20,011 --> 00:01:22,954
+Elige el ámbito, CSV y
+los campos Profesional.
+
+19
+00:01:28,971 --> 00:01:31,236
+Revisa y guarda el archivo en Archivos.
+
+20
+00:01:38,191 --> 00:01:41,561
+La exportación se hace en tu
+dispositivo y no se sube nada.
+
+21
+00:01:41,911 --> 00:01:45,112
+Compact Contacts, para Mac, iPhone y iPad.
+
+22
+00:01:45,462 --> 00:01:48,851
+Las guías paso a paso están
+en compactcontacts.com.
+
